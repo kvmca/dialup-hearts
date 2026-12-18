@@ -1,14 +1,14 @@
 {
   "theme_api": 1,
-  "id": "io.github.obizsko-cell.aqua-disc",
+  "id": "io.github.kvmca.aqua-disc",
   "name": "Aqua Disc",
   "version": "1.0.0",
   "description": "The glossy aqua of a 2005 desktop. Light moves through water behind the chat, bubbles drift up, menus are frosted glass. A light theme.",
   "authors": [
-    "obizsko-cell"
+    "kvmca"
   ],
   "license": "MIT AND CC0-1.0",
-  "source": "https://github.com/obizsko-cell/dialup-hearts/tree/main/themes/aqua-disc",
+  "source": "https://github.com/kvmca/dialup-hearts/tree/main/themes/aqua-disc",
   "preview": [
     "preview.png"
   ],

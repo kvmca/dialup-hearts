@@ -1,14 +1,14 @@
 {
   "theme_api": 1,
-  "id": "io.github.obizsko-cell.uh-oh-98",
+  "id": "io.github.kvmca.uh-oh-98",
   "name": "Uh-Oh 98",
   "version": "1.0.0",
   "description": "Dial-up pager vibes: grey bevelled windows on a teal desktop, a navy title bar, IRC-style lines and a cartoon two-note chirp for every message.",
   "authors": [
-    "obizsko-cell"
+    "kvmca"
   ],
   "license": "MIT AND CC0-1.0",
-  "source": "https://github.com/obizsko-cell/dialup-hearts/tree/main/themes/uh-oh-98",
+  "source": "https://github.com/kvmca/dialup-hearts/tree/main/themes/uh-oh-98",
   "preview": [
     "preview.png"
   ],

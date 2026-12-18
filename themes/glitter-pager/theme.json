@@ -1,14 +1,14 @@
 {
   "theme_api": 1,
-  "id": "io.github.obizsko-cell.glitter-pager",
+  "id": "io.github.kvmca.glitter-pager",
   "name": "Glitter Pager",
   "version": "1.0.0",
   "description": "Bubblegum chrome from a 2003 sticker book. Twinkling stars behind the chat, foil cards, gradient bubbles and a polyphonic ringtone.",
   "authors": [
-    "obizsko-cell"
+    "kvmca"
   ],
   "license": "MIT AND CC0-1.0",
-  "source": "https://github.com/obizsko-cell/dialup-hearts/tree/main/themes/glitter-pager",
+  "source": "https://github.com/kvmca/dialup-hearts/tree/main/themes/glitter-pager",
   "preview": [
     "preview.png"
   ],

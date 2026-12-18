@@ -1,14 +1,14 @@
 {
   "theme_api": 1,
-  "id": "io.github.obizsko-cell.old-blurple",
+  "id": "io.github.kvmca.old-blurple",
   "name": "Old Blurple",
   "version": "1.0.0",
   "description": "The grey-and-blurple chat client look from around 2017, before everything got darker. Soft blips instead of the new sounds, no effects, no fuss.",
   "authors": [
-    "obizsko-cell"
+    "kvmca"
   ],
   "license": "MIT AND CC0-1.0",
-  "source": "https://github.com/obizsko-cell/dialup-hearts/tree/main/themes/old-blurple",
+  "source": "https://github.com/kvmca/dialup-hearts/tree/main/themes/old-blurple",
   "preview": [
     "preview.png"
   ],

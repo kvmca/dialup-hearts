@@ -1,14 +1,14 @@
 {
   "theme_api": 1,
-  "id": "io.github.obizsko-cell.nudge-07",
+  "id": "io.github.kvmca.nudge-07",
   "name": "Nudge '07",
   "version": "1.0.0",
   "description": "After-school instant messaging: glossy blue gradients, \"says:\" after every name, a marimba ring and a rattle when someone mentions you.",
   "authors": [
-    "obizsko-cell"
+    "kvmca"
   ],
   "license": "MIT AND CC0-1.0",
-  "source": "https://github.com/obizsko-cell/dialup-hearts/tree/main/themes/nudge-07",
+  "source": "https://github.com/kvmca/dialup-hearts/tree/main/themes/nudge-07",
   "preview": [
     "preview.png"
   ],

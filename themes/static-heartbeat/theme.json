@@ -1,14 +1,14 @@
 {
   "theme_api": 1,
-  "id": "io.github.obizsko-cell.static-heartbeat",
+  "id": "io.github.kvmca.static-heartbeat",
   "name": "Static Heartbeat",
   "version": "1.0.0",
   "description": "A taped-over VHS of a breakup. Tracking noise rolls down the chat, an ECG ticks under the channels and the red light pulses like a pulse.",
   "authors": [
-    "obizsko-cell"
+    "kvmca"
   ],
   "license": "MIT AND CC0-1.0",
-  "source": "https://github.com/obizsko-cell/dialup-hearts/tree/main/themes/static-heartbeat",
+  "source": "https://github.com/kvmca/dialup-hearts/tree/main/themes/static-heartbeat",
   "preview": [
     "preview.png"
   ],

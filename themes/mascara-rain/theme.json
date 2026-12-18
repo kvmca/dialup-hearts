@@ -1,14 +1,14 @@
 {
   "theme_api": 1,
-  "id": "io.github.obizsko-cell.mascara-rain",
+  "id": "io.github.kvmca.mascara-rain",
   "name": "Mascara Rain",
   "version": "1.0.0",
   "description": "Black eyeliner, pink rain sliding down the chat, scanlines and broken-glass notification sounds. For 3am playlists.",
   "authors": [
-    "obizsko-cell"
+    "kvmca"
   ],
   "license": "MIT AND CC0-1.0",
-  "source": "https://github.com/obizsko-cell/dialup-hearts/tree/main/themes/mascara-rain",
+  "source": "https://github.com/kvmca/dialup-hearts/tree/main/themes/mascara-rain",
   "preview": [
     "preview.png"
   ],

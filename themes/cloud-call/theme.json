@@ -1,14 +1,14 @@
 {
   "theme_api": 1,
-  "id": "io.github.obizsko-cell.cloud-call",
+  "id": "io.github.kvmca.cloud-call",
   "name": "Cloud Call",
   "version": "1.0.0",
   "description": "Sky-blue video-call client circa 2010. Clouds drift slowly behind rounded chat bubbles, calls ring with bubbly pops. A light theme.",
   "authors": [
-    "obizsko-cell"
+    "kvmca"
   ],
   "license": "MIT AND CC0-1.0",
-  "source": "https://github.com/obizsko-cell/dialup-hearts/tree/main/themes/cloud-call",
+  "source": "https://github.com/kvmca/dialup-hearts/tree/main/themes/cloud-call",
   "preview": [
     "preview.png"
   ],

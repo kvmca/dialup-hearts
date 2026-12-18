@@ -42,7 +42,7 @@ Easiest way, inside Yapfast:
 
 1. **Settings → Themes → Add from URL**
 2. Paste the link to one theme folder, e.g.
-   `https://github.com/obizsko-cell/dialup-hearts/tree/main/themes/mascara-rain`
+   `https://github.com/kvmca/dialup-hearts/tree/main/themes/mascara-rain`
 3. **Find theme**, look at the review, then **Try 30 s** or **Install**.
 
 Or from a terminal, after cloning:
@@ -92,7 +92,7 @@ rest are cut, pitched and layered from Kenney's CC0 packs.
 
 ```powershell
 pip install numpy pillow soundfile
-python tools/build.py --kenney path\to\kenney-audio --owner obizsko-cell
+python tools/build.py --kenney path\to\kenney-audio --owner kvmca
 yapfast theme check .\themes\mascara-rain
 ```
 
