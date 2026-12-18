@@ -1,0 +1,21 @@
+﻿== processes
+
+   Id StartTime             
+   -- ---------             
+16896 12/18/2026 11:24:47 PM
+
+
+
+== log tail (theme lines)
+
+Name        Length LastWriteTime         
+----        ------ -------------         
+yapfast.log   3545 12/18/2026 11:24:57 PM
+
+
+
+2026-12-18T20:24:51.510719Z  WARN yapfast_discord::spotify: couldn't reach Spotify error=error sending request
+2026-12-18T20:24:51.849842Z  WARN yapfast_discord::spotify: couldn't reach Spotify's socket error=IO error: cannot decrypt peer's message
+2026-12-18T20:24:53.115246Z  WARN yapfast_discord::spotify: couldn't reach Spotify error=error sending request
+2026-12-18T20:25:03.659320Z  WARN yapfast_discord::spotify: Spotify refused to send its player's changes
+2026-12-18T20:25:06.033507Z  WARN yapfast_discord::spotify: couldn't reach Spotify's socket error=IO error: Varolan bir baÄŸlantÄ± uzaktaki bir ana bilgisayar tarafÄ±ndan zorla kapatÄ±ldÄ±. (os error 10054)

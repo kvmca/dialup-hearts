@@ -1,0 +1,234 @@
+{
+  "theme_api": 1,
+  "id": "io.github.kvmca.midnight",
+  "name": "Midnight Yap",
+  "version": "1.0.0",
+  "description": "midnight by refact0r, rebuilt for YapFast: deep blue-grey night colours, soft rounded panels, a cold blue accent and a faint moonlight glow in the corner.",
+  "authors": [
+    "kvmca",
+    "refact0r"
+  ],
+  "license": "MIT AND CC0-1.0 AND OFL-1.1",
+  "source": "https://github.com/kvmca/dialup-hearts/tree/main/themes/midnight",
+  "preview": [
+    "preview.png"
+  ],
+  "shape": {
+    "button": {
+      "radius": 8
+    },
+    "field": {
+      "radius": 8
+    },
+    "menu": {
+      "radius": 8
+    },
+    "dialog": {
+      "radius": 8
+    },
+    "chip": {
+      "radius": 8
+    },
+    "toast": {
+      "radius": 8
+    },
+    "popout": {
+      "radius": 8
+    },
+    "picker": {
+      "radius": 8
+    },
+    "composer": {
+      "radius": 10
+    },
+    "card": {
+      "radius": 10
+    },
+    "avatar": {
+      "radius": 50
+    },
+    "row": {
+      "radius": 6,
+      "inset": [
+        8,
+        1
+      ]
+    },
+    "scrollbar": {
+      "radius": 999,
+      "width": 4,
+      "hover_width": 8
+    },
+    "outline_width": 1
+  },
+  "type": {
+    "body": {
+      "font": "fonts/Figtree.ttf"
+    },
+    "headings": {
+      "font": "fonts/Figtree.ttf",
+      "weight": 700
+    },
+    "labels": {
+      "font": "fonts/Figtree.ttf"
+    }
+  },
+  "motion": {
+    "quick": 160,
+    "popup": 200,
+    "curve": "ease-out",
+    "hover": "none",
+    "press": "scale",
+    "open": "fade",
+    "close": "reverse"
+  },
+  "art": {
+    "overlays": [
+      {
+        "kind": "flare",
+        "colour": "#7cb3eb",
+        "opacity": 0.12,
+        "size": 150,
+        "at": [
+          0.97,
+          0.04
+        ],
+        "period": 6000
+      }
+    ],
+    "events": {
+      "click": "ripple",
+      "hover": "none",
+      "select": {
+        "effect": "highlighter",
+        "colour": "#7cb3eb"
+      }
+    },
+    "transition": {
+      "kind": "fade",
+      "duration": 200
+    }
+  },
+  "sounds": {
+    "message": "sounds/message.ogg",
+    "mention": "sounds/mention.ogg",
+    "join": "sounds/join.ogg",
+    "leave": "sounds/leave.ogg",
+    "mute": "sounds/mute.ogg",
+    "unmute": "sounds/unmute.ogg",
+    "deafen": "sounds/deafen.ogg",
+    "undeafen": "sounds/undeafen.ogg",
+    "ring": "sounds/ring.ogg",
+    "ringback": "sounds/ringback.ogg",
+    "hover": {
+      "file": "sounds/hover.ogg",
+      "volume": 0.6
+    },
+    "press": "sounds/press.ogg",
+    "menu-open": "sounds/menu-open.ogg",
+    "menu-close": "sounds/menu-close.ogg",
+    "popup-open": "sounds/popup-open.ogg",
+    "popup-close": "sounds/popup-close.ogg",
+    "toggle-on": "sounds/toggle-on.ogg",
+    "toggle-off": "sounds/toggle-off.ogg",
+    "send": "sounds/send.ogg",
+    "reaction-add": "sounds/reaction-add.ogg",
+    "theme-applied": "sounds/theme-applied.ogg"
+  },
+  "icons": {
+    "hash": "icons/hash.svg",
+    "send-horizontal": "icons/send-horizontal.svg",
+    "settings": "icons/settings.svg",
+    "mic": "icons/mic.svg",
+    "mic-off": "icons/mic-off.svg",
+    "headphones": "icons/headphones.svg",
+    "plus": "icons/plus.svg",
+    "search": "icons/search.svg",
+    "bell": "icons/bell.svg",
+    "pin": "icons/pin.svg",
+    "play": "icons/play.svg",
+    "pause": "icons/pause.svg",
+    "music": "icons/music.svg",
+    "inbox": "icons/inbox.svg",
+    "video": "icons/video.svg",
+    "reply": "icons/reply.svg",
+    "x": "icons/x.svg",
+    "check": "icons/check.svg",
+    "lock": "icons/lock.svg",
+    "link": "icons/link.svg",
+    "image": "icons/image.svg",
+    "folder": "icons/folder.svg",
+    "download": "icons/download.svg",
+    "rules": "icons/rules.svg"
+  },
+  "layout": {
+    "messages": "flat",
+    "rail_tiles": {
+      "shape": "square",
+      "radius": 14,
+      "hover": "lift",
+      "hover_amount": 2,
+      "pill": true
+    }
+  },
+  "chrome": {
+    "labels": {
+      "composer": "Message #{channel}"
+    }
+  },
+  "variants": {
+    "dark": {
+      "base": "yap",
+      "colours": {
+        "hover": "#ffffff14",
+        "row-hover": "#ffffff0d",
+        "active": "#ffffff1f",
+        "shimmer": "#ffffff10",
+        "overlay": "#ffffff",
+        "rail": "#16181d",
+        "sidebar": "#1c1f26",
+        "chat": "#1c1f26",
+        "panel": "#16181d",
+        "raised": "#23272f",
+        "field": "#23272f",
+        "line": "#2b303b",
+        "text": "#edf0f8",
+        "secondary": "#c3cbdc",
+        "muted": "#9facc6",
+        "faint": "#6b768d",
+        "link": "#8cc3fc",
+        "accent": "#7cb3eb",
+        "accent-hover": "#8cc3fc",
+        "on-accent": "#16181d",
+        "sunken": "#121418",
+        "row-selected": "#2b303b",
+        "live": "#73c385",
+        "loud": "#da7d9b",
+        "outline": "#2b303b",
+        "outline-chat": "#2b303b",
+        "outline-field": "#2b303b",
+        "edge": "#121418",
+        "stage": "#1c1f26",
+        "composer": "#23272f",
+        "menu": "#23272f",
+        "actions": "#23272f",
+        "account": "#16181d",
+        "code": "#121418",
+        "embed": "#16181d",
+        "tooltip": "#121418",
+        "button-default": "#23272f",
+        "button-default-hover": "#23272f",
+        "reply-spine": "#6b768d",
+        "avatar": "#6b768d",
+        "accent-text": "#8cc3fc",
+        "selection": "#7cb3eb55",
+        "accent-soft": "#7cb3eb26",
+        "mentioned": "#da7d9b14",
+        "mentioned-hover": "#da7d9b1f",
+        "mention-chip": "#8cc3fc",
+        "focus-ring": "#7cb3eb",
+        "row-selected-text": "#edf0f8"
+      }
+    }
+  }
+}

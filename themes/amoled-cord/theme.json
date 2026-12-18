@@ -1,0 +1,172 @@
+{
+  "theme_api": 1,
+  "id": "io.github.kvmca.amoled-cord",
+  "name": "AMOLED Yap",
+  "version": "1.0.0",
+  "description": "AMOLED-Cord by LuckFire, rebuilt for YapFast: true black everywhere so OLED pixels switch off, thin grey lines, nothing extra. Lights out.",
+  "authors": [
+    "kvmca",
+    "LuckFire"
+  ],
+  "license": "MIT AND CC0-1.0",
+  "source": "https://github.com/kvmca/dialup-hearts/tree/main/themes/amoled-cord",
+  "preview": [
+    "preview.png"
+  ],
+  "shape": {
+    "button": {
+      "radius": 8
+    },
+    "field": {
+      "radius": 8
+    },
+    "menu": {
+      "radius": 8
+    },
+    "dialog": {
+      "radius": 8
+    },
+    "chip": {
+      "radius": 8
+    },
+    "toast": {
+      "radius": 8
+    },
+    "popout": {
+      "radius": 8
+    },
+    "picker": {
+      "radius": 8
+    },
+    "composer": {
+      "radius": 8
+    },
+    "card": {
+      "radius": 8
+    },
+    "avatar": {
+      "radius": 50
+    },
+    "row": {
+      "radius": 4,
+      "inset": [
+        8,
+        1
+      ]
+    },
+    "scrollbar": {
+      "radius": 999,
+      "width": 4,
+      "hover_width": 8
+    },
+    "outline_width": 1
+  },
+  "motion": {
+    "quick": 100,
+    "popup": 140,
+    "curve": "ease-out",
+    "hover": "none",
+    "press": "scale",
+    "open": "fade",
+    "close": "reverse"
+  },
+  "art": {
+    "events": {
+      "click": "ripple",
+      "hover": "none",
+      "select": {
+        "effect": "highlighter",
+        "colour": "#5865f2"
+      }
+    }
+  },
+  "sounds": {
+    "message": "sounds/message.ogg",
+    "mention": "sounds/mention.ogg",
+    "join": "sounds/join.ogg",
+    "leave": "sounds/leave.ogg",
+    "mute": "sounds/mute.ogg",
+    "unmute": "sounds/unmute.ogg",
+    "deafen": "sounds/deafen.ogg",
+    "undeafen": "sounds/undeafen.ogg",
+    "ring": "sounds/ring.ogg",
+    "ringback": "sounds/ringback.ogg",
+    "hover": {
+      "file": "sounds/hover.ogg",
+      "volume": 0.6
+    },
+    "press": "sounds/press.ogg",
+    "menu-open": "sounds/menu-open.ogg",
+    "menu-close": "sounds/menu-close.ogg",
+    "popup-open": "sounds/popup-open.ogg",
+    "popup-close": "sounds/popup-close.ogg",
+    "toggle-on": "sounds/toggle-on.ogg",
+    "toggle-off": "sounds/toggle-off.ogg",
+    "send": "sounds/send.ogg",
+    "reaction-add": "sounds/reaction-add.ogg",
+    "theme-applied": "sounds/theme-applied.ogg"
+  },
+  "layout": {
+    "messages": "flat"
+  },
+  "chrome": {
+    "labels": {
+      "composer": "Message #{channel}"
+    }
+  },
+  "variants": {
+    "dark": {
+      "base": "yap",
+      "colours": {
+        "hover": "#ffffff14",
+        "row-hover": "#ffffff0d",
+        "active": "#ffffff1f",
+        "shimmer": "#ffffff10",
+        "overlay": "#ffffff",
+        "rail": "#000000",
+        "sidebar": "#000000",
+        "chat": "#000000",
+        "panel": "#000000",
+        "raised": "#111111",
+        "field": "#0c0c0c",
+        "line": "#1c1c1c",
+        "text": "#ffffff",
+        "secondary": "#d9d9d9",
+        "muted": "#a6a6a6",
+        "faint": "#6e6e6e",
+        "link": "#5fa8ff",
+        "accent": "#5865f2",
+        "accent-hover": "#6d78f5",
+        "on-accent": "#ffffff",
+        "sunken": "#000000",
+        "row-selected": "#1a1a1a",
+        "tooltip": "#111111",
+        "menu": "#0a0a0a",
+        "live": "#3ba55d",
+        "loud": "#ed4245",
+        "outline": "#1c1c1c",
+        "outline-chat": "#1c1c1c",
+        "outline-field": "#1c1c1c",
+        "edge": "#000000",
+        "stage": "#000000",
+        "composer": "#0c0c0c",
+        "actions": "#111111",
+        "account": "#000000",
+        "code": "#000000",
+        "embed": "#000000",
+        "button-default": "#0c0c0c",
+        "button-default-hover": "#111111",
+        "reply-spine": "#6e6e6e",
+        "avatar": "#6e6e6e",
+        "accent-text": "#5fa8ff",
+        "selection": "#5865f255",
+        "accent-soft": "#5865f226",
+        "mentioned": "#ed424514",
+        "mentioned-hover": "#ed42451f",
+        "mention-chip": "#5fa8ff",
+        "focus-ring": "#5865f2",
+        "row-selected-text": "#ffffff"
+      }
+    }
+  }
+}

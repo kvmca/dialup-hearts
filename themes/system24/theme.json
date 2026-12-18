@@ -1,0 +1,253 @@
+{
+  "theme_api": 1,
+  "id": "io.github.kvmca.system24",
+  "name": "System24 Yap",
+  "version": "1.0.0",
+  "description": "system24 by refact0r, rebuilt for YapFast: a terminal-style client in grey monospace, square panels, thick borders, a lilac accent and PC-speaker beeps.",
+  "authors": [
+    "kvmca",
+    "refact0r"
+  ],
+  "license": "MIT AND CC0-1.0 AND OFL-1.1",
+  "source": "https://github.com/kvmca/dialup-hearts/tree/main/themes/system24",
+  "preview": [
+    "preview.png"
+  ],
+  "shape": {
+    "button": {
+      "radius": 0
+    },
+    "field": {
+      "radius": 0
+    },
+    "menu": {
+      "radius": 0
+    },
+    "dialog": {
+      "radius": 0
+    },
+    "chip": {
+      "radius": 0
+    },
+    "toast": {
+      "radius": 0
+    },
+    "popout": {
+      "radius": 0
+    },
+    "picker": {
+      "radius": 0
+    },
+    "composer": {
+      "radius": 0
+    },
+    "card": {
+      "radius": 0
+    },
+    "avatar": {
+      "radius": 0
+    },
+    "row": {
+      "radius": 0,
+      "inset": [
+        8,
+        1
+      ]
+    },
+    "scrollbar": {
+      "radius": 0,
+      "width": 4,
+      "hover_width": 6
+    },
+    "outline_width": 2
+  },
+  "type": {
+    "body": {
+      "font": "fonts/DMMono-Regular.ttf"
+    },
+    "headings": {
+      "font": "fonts/DMMono-Medium.ttf",
+      "weight": 500
+    },
+    "labels": {
+      "font": "fonts/DMMono-Regular.ttf",
+      "letter_spacing": 0.5
+    },
+    "names": {
+      "weight": 500
+    }
+  },
+  "spacing": {
+    "density": "compact"
+  },
+  "motion": {
+    "quick": 80,
+    "popup": 100,
+    "curve": "linear",
+    "hover": "none",
+    "press": "none",
+    "open": "fade",
+    "close": "reverse"
+  },
+  "art": {
+    "overlays": [
+      {
+        "kind": "scanlines",
+        "size": 2,
+        "opacity": 0.03,
+        "on": "chat"
+      }
+    ],
+    "events": {
+      "click": "none",
+      "hover": "none",
+      "select": {
+        "effect": "highlighter",
+        "colour": "#ba9cef"
+      }
+    }
+  },
+  "sounds": {
+    "message": "sounds/message.ogg",
+    "mention": "sounds/mention.ogg",
+    "join": "sounds/join.ogg",
+    "leave": "sounds/leave.ogg",
+    "mute": "sounds/mute.ogg",
+    "unmute": "sounds/unmute.ogg",
+    "deafen": "sounds/deafen.ogg",
+    "undeafen": "sounds/undeafen.ogg",
+    "ring": "sounds/ring.ogg",
+    "ringback": "sounds/ringback.ogg",
+    "hover": {
+      "file": "sounds/hover.ogg",
+      "volume": 0.6
+    },
+    "press": "sounds/press.ogg",
+    "menu-open": "sounds/menu-open.ogg",
+    "menu-close": "sounds/menu-close.ogg",
+    "popup-open": "sounds/popup-open.ogg",
+    "popup-close": "sounds/popup-close.ogg",
+    "toggle-on": "sounds/toggle-on.ogg",
+    "toggle-off": "sounds/toggle-off.ogg",
+    "send": "sounds/send.ogg",
+    "reaction-add": "sounds/reaction-add.ogg",
+    "theme-applied": "sounds/theme-applied.ogg"
+  },
+  "icons": {
+    "hash": "icons/hash.svg",
+    "send-horizontal": "icons/send-horizontal.svg",
+    "settings": "icons/settings.svg",
+    "mic": "icons/mic.svg",
+    "mic-off": "icons/mic-off.svg",
+    "headphones": "icons/headphones.svg",
+    "plus": "icons/plus.svg",
+    "search": "icons/search.svg",
+    "bell": "icons/bell.svg",
+    "pin": "icons/pin.svg",
+    "play": "icons/play.svg",
+    "pause": "icons/pause.svg",
+    "music": "icons/music.svg",
+    "inbox": "icons/inbox.svg",
+    "video": "icons/video.svg",
+    "reply": "icons/reply.svg",
+    "x": "icons/x.svg",
+    "check": "icons/check.svg",
+    "lock": "icons/lock.svg",
+    "link": "icons/link.svg",
+    "image": "icons/image.svg",
+    "folder": "icons/folder.svg",
+    "download": "icons/download.svg",
+    "rules": "icons/rules.svg"
+  },
+  "layout": {
+    "messages": "flat",
+    "rail_tiles": {
+      "shape": "square",
+      "radius": 0,
+      "hover": "none"
+    }
+  },
+  "content": {
+    "avatars": {
+      "shape": {
+        "rounded": 0
+      }
+    }
+  },
+  "chrome": {
+    "labels": {
+      "composer": "> message #{channel}",
+      "typing": "[{name}] typing..."
+    },
+    "status": {
+      "text": "[ {channel} ] {typing}",
+      "position": "below"
+    },
+    "time": "HH:MM"
+  },
+  "variants": {
+    "dark": {
+      "base": "graphite",
+      "content": {
+        "names": {
+          "palette": [
+            "#caacff",
+            "#8cc3fc",
+            "#73c385",
+            "#da7d9b"
+          ]
+        }
+      },
+      "colours": {
+        "hover": "#ffffff14",
+        "row-hover": "#ffffff0d",
+        "active": "#ffffff1f",
+        "shimmer": "#ffffff10",
+        "overlay": "#ffffff",
+        "rail": "#141414",
+        "sidebar": "#141414",
+        "chat": "#141414",
+        "panel": "#1d1d1d",
+        "raised": "#262626",
+        "field": "#1d1d1d",
+        "line": "#303030",
+        "text": "#eeeeee",
+        "secondary": "#cecece",
+        "muted": "#aeaeae",
+        "faint": "#808080",
+        "link": "#caacff",
+        "accent": "#ba9cef",
+        "accent-hover": "#caacff",
+        "on-accent": "#141414",
+        "sunken": "#0f0f0f",
+        "outline": "#484848",
+        "outline-chat": "#484848",
+        "row-selected": "#303030",
+        "live": "#73c385",
+        "loud": "#da7d9b",
+        "outline-field": "#303030",
+        "edge": "#0f0f0f",
+        "stage": "#141414",
+        "composer": "#1d1d1d",
+        "menu": "#262626",
+        "actions": "#262626",
+        "account": "#1d1d1d",
+        "code": "#0f0f0f",
+        "embed": "#1d1d1d",
+        "tooltip": "#0f0f0f",
+        "button-default": "#1d1d1d",
+        "button-default-hover": "#262626",
+        "reply-spine": "#808080",
+        "avatar": "#808080",
+        "accent-text": "#caacff",
+        "selection": "#ba9cef55",
+        "accent-soft": "#ba9cef26",
+        "mentioned": "#da7d9b14",
+        "mentioned-hover": "#da7d9b1f",
+        "mention-chip": "#caacff",
+        "focus-ring": "#ba9cef",
+        "row-selected-text": "#eeeeee"
+      }
+    }
+  }
+}

@@ -2,8 +2,8 @@
   "theme_api": 1,
   "id": "io.github.kvmca.scene-kid-checkers",
   "name": "Scene Kid Checkers",
-  "version": "1.0.0",
-  "description": "Checkerboard slip-ons and a zebra belt. Messages are taped-up scraps, names are cut out of magazines, everything is lime and fuchsia on black.",
+  "version": "1.1.0",
+  "description": "Checkerboard slip-ons behind the channel list, names cut out of magazines, scraps flying when you send, everything lime and fuchsia on black.",
   "authors": [
     "kvmca"
   ],
@@ -113,13 +113,6 @@
             10
           ]
         }
-      ],
-      "rail": [
-        {
-          "image": "art/zebra.png",
-          "fit": "tile",
-          "opacity": 0.9
-        }
       ]
     },
     "overlays": [
@@ -179,16 +172,14 @@
     "theme-applied": "sounds/theme-applied.ogg"
   },
   "layout": {
-    "messages": "cards",
-    "cards": {
-      "tilt": 1.2,
-      "gap": 10,
-      "padding": 12,
-      "shadow": {
-        "blur": 0,
-        "x": 3,
-        "y": 3,
-        "colour": "#ff3fb466"
+    "messages": "flat",
+    "channel_rows": {
+      "selected": {
+        "underline": {
+          "colour": "#39ff14",
+          "width": 2,
+          "offset": 2
+        }
       }
     }
   },

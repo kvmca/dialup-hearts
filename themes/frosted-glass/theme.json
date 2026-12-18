@@ -1,0 +1,242 @@
+{
+  "theme_api": 1,
+  "id": "io.github.kvmca.frosted-glass",
+  "name": "Frosted Glass Yap",
+  "version": "1.0.0",
+  "description": "Frosted Glass by Gibbu (DiscordStyles), rebuilt for YapFast: the client floats on a slowly moving purple-to-blue blur with drifting bokeh lights, panels dimmed like frosted windows.",
+  "authors": [
+    "kvmca",
+    "Gibbu (DiscordStyles)"
+  ],
+  "license": "MIT AND CC0-1.0",
+  "source": "https://github.com/kvmca/dialup-hearts/tree/main/themes/frosted-glass",
+  "preview": [
+    "preview.png"
+  ],
+  "shape": {
+    "button": {
+      "radius": 10
+    },
+    "field": {
+      "radius": 10
+    },
+    "menu": {
+      "radius": 10
+    },
+    "dialog": {
+      "radius": 10
+    },
+    "chip": {
+      "radius": 10
+    },
+    "toast": {
+      "radius": 10
+    },
+    "popout": {
+      "radius": 10
+    },
+    "picker": {
+      "radius": 10
+    },
+    "composer": {
+      "radius": 12
+    },
+    "card": {
+      "radius": 12,
+      "shadow": {
+        "blur": 30,
+        "y": 10,
+        "colour": "#00000055"
+      }
+    },
+    "avatar": {
+      "radius": 50
+    },
+    "row": {
+      "radius": 8,
+      "inset": [
+        8,
+        1
+      ]
+    },
+    "scrollbar": {
+      "radius": 999,
+      "width": 4,
+      "hover_width": 8
+    },
+    "outline_width": 1
+  },
+  "motion": {
+    "quick": 160,
+    "popup": 220,
+    "curve": "ease-out",
+    "hover": "lift",
+    "press": "scale",
+    "open": "zoom",
+    "close": "reverse"
+  },
+  "art": {
+    "surfaces": {
+      "window": [
+        {
+          "image": "art/bokeh.jpg",
+          "fit": "cover",
+          "blur": 6,
+          "frames": {
+            "count": 16,
+            "columns": 4,
+            "period": 9600
+          }
+        }
+      ]
+    },
+    "glass": {
+      "surfaces": [
+        "menu",
+        "dialog",
+        "popout",
+        "picker"
+      ],
+      "blur": 24,
+      "opacity": 0.7,
+      "highlight": "#ffffff30",
+      "rim": {
+        "colour": "#ffffff40",
+        "width": 1
+      }
+    },
+    "text": {
+      "headings": {
+        "shadow": {
+          "blur": 6,
+          "x": 0,
+          "y": 1,
+          "colour": "#00000088"
+        }
+      }
+    },
+    "particles": [
+      {
+        "preset": "bubbles",
+        "on": "message.sent",
+        "colours": [
+          "#ff339f",
+          "#8ec5ff",
+          "#ffffff"
+        ],
+        "count": 10,
+        "from": "send-button",
+        "z": "over"
+      }
+    ],
+    "events": {
+      "click": "ripple",
+      "hover": "gloss",
+      "select": {
+        "effect": "highlighter",
+        "colour": "#ff339f"
+      }
+    },
+    "transition": {
+      "kind": "dissolve",
+      "duration": 240
+    }
+  },
+  "sounds": {
+    "message": "sounds/message.ogg",
+    "mention": "sounds/mention.ogg",
+    "join": "sounds/join.ogg",
+    "leave": "sounds/leave.ogg",
+    "mute": "sounds/mute.ogg",
+    "unmute": "sounds/unmute.ogg",
+    "deafen": "sounds/deafen.ogg",
+    "undeafen": "sounds/undeafen.ogg",
+    "ring": "sounds/ring.ogg",
+    "ringback": "sounds/ringback.ogg",
+    "hover": {
+      "file": "sounds/hover.ogg",
+      "volume": 0.6
+    },
+    "press": "sounds/press.ogg",
+    "menu-open": "sounds/menu-open.ogg",
+    "menu-close": "sounds/menu-close.ogg",
+    "popup-open": "sounds/popup-open.ogg",
+    "popup-close": "sounds/popup-close.ogg",
+    "toggle-on": "sounds/toggle-on.ogg",
+    "toggle-off": "sounds/toggle-off.ogg",
+    "send": "sounds/send.ogg",
+    "reaction-add": "sounds/reaction-add.ogg",
+    "theme-applied": "sounds/theme-applied.ogg"
+  },
+  "layout": {
+    "messages": "flat",
+    "rail_tiles": {
+      "shape": "square",
+      "radius": 14,
+      "hover": "lift",
+      "hover_amount": 2,
+      "pill": true
+    }
+  },
+  "chrome": {
+    "labels": {
+      "composer": "Message #{channel}"
+    }
+  },
+  "variants": {
+    "dark": {
+      "base": "yap",
+      "colours": {
+        "hover": "#ffffff14",
+        "row-hover": "#ffffff0d",
+        "active": "#ffffff1f",
+        "shimmer": "#ffffff10",
+        "overlay": "#ffffff",
+        "rail": "#000000cc",
+        "sidebar": "#000000cc",
+        "chat": "#00000099",
+        "panel": "#000000b3",
+        "raised": "#14102af2",
+        "field": "#1a1430",
+        "line": "#ffffff1f",
+        "text": "#ffffff",
+        "secondary": "#e6e1f5",
+        "muted": "#c1b9d9",
+        "faint": "#8f86ab",
+        "link": "#00b0f4",
+        "accent": "#673ab7",
+        "accent-hover": "#7b4fd1",
+        "on-accent": "#ffffff",
+        "sunken": "#000000cc",
+        "menu": "#140f26f2",
+        "tooltip": "#0d0a1a",
+        "on-tooltip": "#ffffff",
+        "row-selected": "#2a2140",
+        "live": "#43b581",
+        "loud": "#ff339f",
+        "outline": "#ffffff1f",
+        "outline-chat": "#ffffff1f",
+        "outline-field": "#ffffff1f",
+        "edge": "#000000cc",
+        "stage": "#00000099",
+        "composer": "#1a1430",
+        "actions": "#14102af2",
+        "account": "#000000b3",
+        "code": "#000000cc",
+        "embed": "#000000b3",
+        "button-default": "#1a1430",
+        "button-default-hover": "#14102af2",
+        "reply-spine": "#8f86ab",
+        "avatar": "#8f86ab",
+        "accent-text": "#00b0f4",
+        "selection": "#673ab755",
+        "accent-soft": "#673ab726",
+        "mentioned": "#ff339f14",
+        "mentioned-hover": "#ff339f1f",
+        "mention-chip": "#00b0f4",
+        "focus-ring": "#673ab7",
+        "row-selected-text": "#ffffff"
+      }
+    }
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "theme_api": 1,
+  "id": "io.github.kvmca.green-room",
+  "name": "Green Room",
+  "version": "1.0.0",
+  "description": "A music-app look for chat, in the spirit of CapnKitten's Spotify Discord: black and near-black cards, a bright green accent, pill buttons, a round message bar and its own bold icons.",
+  "authors": [
+    "kvmca"
+  ],
+  "license": "MIT AND CC0-1.0 AND OFL-1.1",
+  "source": "https://github.com/kvmca/dialup-hearts/tree/main/themes/green-room",
+  "preview": [
+    "preview.png"
+  ],
+  "shape": {
+    "button": {
+      "radius": 18
+    },
+    "field": {
+      "radius": 8
+    },
+    "menu": {
+      "radius": 6
+    },
+    "dialog": {
+      "radius": 8
+    },
+    "chip": {
+      "radius": 999
+    },
+    "toast": {
+      "radius": 8
+    },
+    "popout": {
+      "radius": 10
+    },
+    "picker": {
+      "radius": 8
+    },
+    "composer": {
+      "radius": 27
+    },
+    "card": {
+      "radius": 8,
+      "shadow": {
+        "blur": 24,
+        "y": 8,
+        "colour": "#00000080"
+      }
+    },
+    "avatar": {
+      "radius": 50
+    },
+    "row": {
+      "radius": 6,
+      "inset": [
+        8,
+        1
+      ]
+    },
+    "scrollbar": {
+      "radius": 999,
+      "width": 4,
+      "hover_width": 8
+    },
+    "outline_width": 1,
+    "toggle": {
+      "radius": 999
+    }
+  },
+  "type": {
+    "body": {
+      "font": "fonts/Figtree.ttf"
+    },
+    "headings": {
+      "font": "fonts/Figtree.ttf",
+      "weight": 800
+    },
+    "labels": {
+      "font": "fonts/Figtree.ttf"
+    },
+    "names": {
+      "weight": 700
+    }
+  },
+  "spacing": {
+    "message_group_gap": 14
+  },
+  "motion": {
+    "quick": 140,
+    "popup": 180,
+    "curve": "ease-out",
+    "hover": "lift",
+    "press": "scale",
+    "open": "zoom",
+    "close": "reverse"
+  },
+  "art": {
+    "events": {
+      "click": "ripple",
+      "hover": "none",
+      "select": {
+        "effect": "highlighter",
+        "colour": "#1db954"
+      }
+    },
+    "transition": {
+      "kind": "fade",
+      "duration": 200
+    }
+  },
+  "sounds": {
+    "message": "sounds/message.ogg",
+    "mention": "sounds/mention.ogg",
+    "join": "sounds/join.ogg",
+    "leave": "sounds/leave.ogg",
+    "mute": "sounds/mute.ogg",
+    "unmute": "sounds/unmute.ogg",
+    "deafen": "sounds/deafen.ogg",
+    "undeafen": "sounds/undeafen.ogg",
+    "ring": "sounds/ring.ogg",
+    "ringback": "sounds/ringback.ogg",
+    "hover": {
+      "file": "sounds/hover.ogg",
+      "volume": 0.6
+    },
+    "press": "sounds/press.ogg",
+    "menu-open": "sounds/menu-open.ogg",
+    "menu-close": "sounds/menu-close.ogg",
+    "popup-open": "sounds/popup-open.ogg",
+    "popup-close": "sounds/popup-close.ogg",
+    "toggle-on": "sounds/toggle-on.ogg",
+    "toggle-off": "sounds/toggle-off.ogg",
+    "send": "sounds/send.ogg",
+    "reaction-add": "sounds/reaction-add.ogg",
+    "theme-applied": "sounds/theme-applied.ogg"
+  },
+  "icons": {
+    "hash": "icons/hash.svg",
+    "send-horizontal": "icons/send-horizontal.svg",
+    "settings": "icons/settings.svg",
+    "mic": "icons/mic.svg",
+    "mic-off": "icons/mic-off.svg",
+    "headphones": "icons/headphones.svg",
+    "plus": "icons/plus.svg",
+    "search": "icons/search.svg",
+    "bell": "icons/bell.svg",
+    "pin": "icons/pin.svg",
+    "play": "icons/play.svg",
+    "pause": "icons/pause.svg",
+    "music": "icons/music.svg",
+    "inbox": "icons/inbox.svg",
+    "video": "icons/video.svg",
+    "reply": "icons/reply.svg",
+    "x": "icons/x.svg",
+    "check": "icons/check.svg",
+    "lock": "icons/lock.svg",
+    "link": "icons/link.svg",
+    "image": "icons/image.svg",
+    "folder": "icons/folder.svg",
+    "download": "icons/download.svg",
+    "rules": "icons/rules.svg"
+  },
+  "layout": {
+    "messages": "flat",
+    "rail_tiles": {
+      "shape": "square",
+      "radius": 8,
+      "hover": "lift",
+      "hover_amount": 2,
+      "pill": true
+    },
+    "channel_rows": {
+      "selected": {
+        "underline": {
+          "colour": "#1db954",
+          "width": 2,
+          "offset": 2
+        }
+      }
+    }
+  },
+  "chrome": {
+    "labels": {
+      "composer": "Message #{channel}",
+      "typing": "{name} is typing…"
+    },
+    "status": {
+      "text": "♫ {channel} · {typing}",
+      "position": "below"
+    }
+  },
+  "variants": {
+    "dark": {
+      "base": "yap",
+      "content": {
+        "names": {
+          "palette": [
+            "#1ed760",
+            "#ffffff",
+            "#b3b3b3",
+            "#f59b23"
+          ]
+        }
+      },
+      "colours": {
+        "hover": "#ffffff14",
+        "row-hover": "#ffffff0d",
+        "active": "#ffffff1f",
+        "shimmer": "#ffffff10",
+        "overlay": "#ffffff",
+        "rail": "#000000",
+        "sidebar": "#121212",
+        "chat": "#121212",
+        "panel": "#000000",
+        "raised": "#282828",
+        "field": "#242424",
+        "line": "#2a2a2a",
+        "text": "#ffffff",
+        "secondary": "#e0e0e0",
+        "muted": "#b3b3b3",
+        "faint": "#7a7a7a",
+        "link": "#1ed760",
+        "accent": "#1db954",
+        "accent-hover": "#1ed760",
+        "on-accent": "#000000",
+        "sunken": "#0a0a0a",
+        "row-selected": "#2a2a2a",
+        "menu": "#282828",
+        "tooltip": "#282828",
+        "on-tooltip": "#ffffff",
+        "live": "#1ed760",
+        "loud": "#f59b23",
+        "outline": "#2a2a2a",
+        "outline-chat": "#2a2a2a",
+        "outline-field": "#2a2a2a",
+        "edge": "#0a0a0a",
+        "stage": "#121212",
+        "composer": "#242424",
+        "actions": "#282828",
+        "account": "#000000",
+        "code": "#0a0a0a",
+        "embed": "#000000",
+        "button-default": "#242424",
+        "button-default-hover": "#282828",
+        "reply-spine": "#7a7a7a",
+        "avatar": "#7a7a7a",
+        "accent-text": "#1ed760",
+        "selection": "#1db95455",
+        "accent-soft": "#1db95426",
+        "mentioned": "#f59b2314",
+        "mentioned-hover": "#f59b231f",
+        "mention-chip": "#1ed760",
+        "focus-ring": "#1db954",
+        "row-selected-text": "#ffffff"
+      }
+    }
+  }
+}

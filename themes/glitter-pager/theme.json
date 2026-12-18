@@ -2,8 +2,8 @@
   "theme_api": 1,
   "id": "io.github.kvmca.glitter-pager",
   "name": "Glitter Pager",
-  "version": "1.0.0",
-  "description": "Bubblegum chrome from a 2003 sticker book. Twinkling stars behind the chat, foil cards, gradient bubbles and a polyphonic ringtone.",
+  "version": "1.1.0",
+  "description": "Bubblegum chrome from a 2003 sticker book. Foil cards, gradient bubbles, sparkles when you send and a polyphonic ringtone.",
   "authors": [
     "kvmca"
   ],
@@ -93,18 +93,6 @@
   },
   "art": {
     "surfaces": {
-      "chat": [
-        {
-          "image": "art/sparkles.png",
-          "fit": "cover",
-          "opacity": 0.55,
-          "frames": {
-            "count": 8,
-            "columns": 4,
-            "period": 2400
-          }
-        }
-      ],
       "rail": {
         "texture": "halftone",
         "colour": "#ff6ad5",

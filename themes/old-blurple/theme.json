@@ -1,9 +1,9 @@
 {
   "theme_api": 1,
   "id": "io.github.kvmca.old-blurple",
-  "name": "Old Blurple",
-  "version": "1.0.0",
-  "description": "The grey-and-blurple chat client look from around 2017, before everything got darker. Soft blips instead of the new sounds, no effects, no fuss.",
+  "name": "Old Blurple '16",
+  "version": "1.1.0",
+  "description": "The 2016 chat client look, after DTM-16 by 11pixels: the #1e2124 server bar, #2e3136 channels, #36393e chat, thin old icons, circle servers and the light mode from back then too.",
   "authors": [
     "kvmca"
   ],
@@ -20,7 +20,7 @@
       "radius": 3
     },
     "composer": {
-      "radius": 8
+      "radius": 5
     },
     "card": {
       "radius": 5,
@@ -70,7 +70,10 @@
   },
   "type": {
     "labels": {
-      "letter_spacing": 0.5
+      "letter_spacing": 0.8
+    },
+    "headings": {
+      "weight": 600
     }
   },
   "motion": {
@@ -108,6 +111,32 @@
     "reaction-add": "sounds/reaction-add.ogg",
     "theme-applied": "sounds/theme-applied.ogg"
   },
+  "icons": {
+    "hash": "icons/hash.svg",
+    "send-horizontal": "icons/send-horizontal.svg",
+    "settings": "icons/settings.svg",
+    "mic": "icons/mic.svg",
+    "mic-off": "icons/mic-off.svg",
+    "headphones": "icons/headphones.svg",
+    "plus": "icons/plus.svg",
+    "search": "icons/search.svg",
+    "bell": "icons/bell.svg",
+    "pin": "icons/pin.svg",
+    "play": "icons/play.svg",
+    "pause": "icons/pause.svg",
+    "music": "icons/music.svg",
+    "inbox": "icons/inbox.svg",
+    "video": "icons/video.svg",
+    "reply": "icons/reply.svg",
+    "x": "icons/x.svg",
+    "check": "icons/check.svg",
+    "lock": "icons/lock.svg",
+    "link": "icons/link.svg",
+    "image": "icons/image.svg",
+    "folder": "icons/folder.svg",
+    "download": "icons/download.svg",
+    "rules": "icons/rules.svg"
+  },
   "layout": {
     "messages": "flat",
     "rail_tiles": {
@@ -116,65 +145,124 @@
       "height": 50,
       "gap": 10,
       "pill": true
+    },
+    "channel_rows": {
+      "headers": {
+        "case": "upper"
+      }
     }
   },
   "chrome": {
     "labels": {
-      "composer": "Message #{channel}"
+      "composer": "Chat in #{channel}..."
     }
   },
   "variants": {
     "dark": {
       "base": "graphite",
       "colours": {
-        "hover": "#4f545c29",
-        "row-hover": "#32353b",
-        "active": "#4f545c52",
+        "hover": "#ffffff0d",
+        "row-hover": "#36393e",
+        "active": "#ffffff1a",
         "shimmer": "#ffffff10",
         "overlay": "#ffffff",
-        "rail": "#202225",
-        "sidebar": "#2f3136",
-        "chat": "#36393f",
-        "panel": "#2f3136",
-        "raised": "#18191c",
-        "field": "#40444b",
-        "line": "#202225",
-        "text": "#dcddde",
-        "secondary": "#b9bbbe",
-        "muted": "#b3b6ba",
-        "faint": "#72767d",
-        "link": "#4cc6ff",
+        "rail": "#1e2124",
+        "sidebar": "#2e3136",
+        "chat": "#36393e",
+        "panel": "#2e3136",
+        "raised": "#1e2124",
+        "field": "#424549",
+        "line": "#282b30",
+        "text": "#ffffff",
+        "secondary": "#c7c9cb",
+        "muted": "#b9bbbe",
+        "faint": "#737f8d",
+        "link": "#5ccfff",
         "accent": "#5b6eae",
         "accent-hover": "#677bc4",
         "on-accent": "#ffffff",
-        "account": "#292b2f",
-        "sunken": "#202225",
-        "composer": "#40444b",
-        "tooltip": "#18191c",
+        "account": "#282b30",
+        "sunken": "#1e2124",
+        "composer": "#424549",
+        "tooltip": "#000000",
         "accent-text": "#8ea1e1",
         "mention-chip": "#8ea1e1",
         "mentioned": "#faa61a0d",
         "mentioned-hover": "#faa61a14",
+        "row-selected": "#42464d",
         "live": "#43b581",
         "loud": "#faa61a",
-        "outline": "#202225",
-        "outline-chat": "#202225",
-        "outline-field": "#202225",
-        "edge": "#202225",
-        "stage": "#36393f",
-        "menu": "#18191c",
-        "actions": "#18191c",
-        "code": "#202225",
-        "embed": "#2f3136",
-        "button-default": "#40444b",
-        "button-default-hover": "#18191c",
-        "reply-spine": "#72767d",
-        "avatar": "#72767d",
+        "outline": "#282b30",
+        "outline-chat": "#282b30",
+        "outline-field": "#282b30",
+        "edge": "#1e2124",
+        "stage": "#36393e",
+        "menu": "#1e2124",
+        "actions": "#1e2124",
+        "code": "#1e2124",
+        "embed": "#2e3136",
+        "button-default": "#424549",
+        "button-default-hover": "#1e2124",
+        "reply-spine": "#737f8d",
+        "avatar": "#737f8d",
         "selection": "#7289da55",
         "accent-soft": "#7289da26",
         "focus-ring": "#7289da",
-        "row-selected": "#18191c",
-        "row-selected-text": "#dcddde"
+        "row-selected-text": "#ffffff"
+      }
+    },
+    "light": {
+      "base": "one-light",
+      "colours": {
+        "hover": "#0000000f",
+        "row-hover": "#0000000a",
+        "active": "#00000017",
+        "shimmer": "#0000000c",
+        "overlay": "#000000",
+        "rail": "#1e2124",
+        "sidebar": "#f3f3f3",
+        "chat": "#ffffff",
+        "panel": "#f3f3f3",
+        "raised": "#ffffff",
+        "field": "#ffffff",
+        "line": "#e3e5e8",
+        "text": "#2e3338",
+        "secondary": "#4f545c",
+        "muted": "#5d6269",
+        "faint": "#87909c",
+        "link": "#0067e0",
+        "accent": "#5b6eae",
+        "accent-hover": "#4e5d94",
+        "on-accent": "#ffffff",
+        "account": "#ebebeb",
+        "sunken": "#ebebeb",
+        "tooltip": "#000000",
+        "on-tooltip": "#ffffff",
+        "row-selected": "#e1e3e5",
+        "outline-field": "#cdcdcd",
+        "mentioned": "#faa61a1a",
+        "mentioned-hover": "#faa61a26",
+        "live": "#2f8a5e",
+        "loud": "#c27a0e",
+        "outline": "#e3e5e8",
+        "outline-chat": "#e3e5e8",
+        "edge": "#ebebeb",
+        "stage": "#ffffff",
+        "composer": "#ffffff",
+        "menu": "#ffffff",
+        "actions": "#ffffff",
+        "code": "#ebebeb",
+        "embed": "#f3f3f3",
+        "button-default": "#ffffff",
+        "button-default-hover": "#ffffff",
+        "reply-spine": "#87909c",
+        "avatar": "#87909c",
+        "accent-text": "#0067e0",
+        "selection": "#5b6eae55",
+        "accent-soft": "#5b6eae26",
+        "mention-chip": "#0067e0",
+        "focus-ring": "#5b6eae",
+        "row-selected-text": "#2e3338"
       }
     }
   }

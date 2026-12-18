@@ -1,0 +1,260 @@
+{
+  "theme_api": 1,
+  "id": "io.github.kvmca.softx",
+  "name": "SoftX Yap",
+  "version": "1.0.0",
+  "description": "SoftX by Gibbu (DiscordStyles), rebuilt for YapFast: soft and comfy, a mint glow, see-through panels over a blurred abstract wallpaper and big friendly avatars.",
+  "authors": [
+    "kvmca",
+    "Gibbu (DiscordStyles)"
+  ],
+  "license": "MIT AND CC0-1.0 AND OFL-1.1",
+  "source": "https://github.com/kvmca/dialup-hearts/tree/main/themes/softx",
+  "preview": [
+    "preview.png"
+  ],
+  "shape": {
+    "button": {
+      "radius": 12
+    },
+    "field": {
+      "radius": 12
+    },
+    "menu": {
+      "radius": 12
+    },
+    "dialog": {
+      "radius": 12
+    },
+    "chip": {
+      "radius": 12
+    },
+    "toast": {
+      "radius": 12
+    },
+    "popout": {
+      "radius": 12
+    },
+    "picker": {
+      "radius": 12
+    },
+    "composer": {
+      "radius": 14
+    },
+    "card": {
+      "radius": 14,
+      "shadow": {
+        "blur": 24,
+        "y": 6,
+        "colour": "#00e6a833"
+      }
+    },
+    "avatar": {
+      "radius": 50
+    },
+    "row": {
+      "radius": 10,
+      "inset": [
+        8,
+        1
+      ]
+    },
+    "scrollbar": {
+      "radius": 999,
+      "width": 4,
+      "hover_width": 8
+    },
+    "outline_width": 1
+  },
+  "type": {
+    "body": {
+      "font": "fonts/Figtree.ttf"
+    },
+    "headings": {
+      "font": "fonts/Figtree.ttf",
+      "weight": 700
+    },
+    "labels": {
+      "font": "fonts/Figtree.ttf"
+    },
+    "names": {
+      "weight": 600
+    }
+  },
+  "spacing": {
+    "avatar_size": 40,
+    "message_group_gap": 14
+  },
+  "motion": {
+    "quick": 150,
+    "popup": 200,
+    "curve": "ease-out",
+    "hover": "lift",
+    "press": "scale",
+    "open": "zoom",
+    "close": "reverse"
+  },
+  "art": {
+    "surfaces": {
+      "window": [
+        {
+          "image": "art/soft.jpg",
+          "fit": "cover"
+        }
+      ]
+    },
+    "glass": {
+      "surfaces": [
+        "menu",
+        "popout",
+        "picker",
+        "dialog"
+      ],
+      "blur": 20,
+      "opacity": 0.8,
+      "highlight": "#ffffff22",
+      "rim": {
+        "colour": "#00e6a844",
+        "width": 1
+      }
+    },
+    "text": {
+      "names": {
+        "glow": {
+          "colour": "#00e6a844",
+          "size": 3
+        }
+      }
+    },
+    "particles": [
+      {
+        "preset": "dust",
+        "on": "message.sent",
+        "colours": [
+          "#00e6a8",
+          "#ffffff"
+        ],
+        "count": 10,
+        "from": "send-button",
+        "z": "over"
+      }
+    ],
+    "events": {
+      "click": "ripple",
+      "hover": "gloss",
+      "select": {
+        "effect": "highlighter",
+        "colour": "#00e6a8"
+      }
+    },
+    "transition": {
+      "kind": "fade",
+      "duration": 220
+    }
+  },
+  "sounds": {
+    "message": "sounds/message.ogg",
+    "mention": "sounds/mention.ogg",
+    "join": "sounds/join.ogg",
+    "leave": "sounds/leave.ogg",
+    "mute": "sounds/mute.ogg",
+    "unmute": "sounds/unmute.ogg",
+    "deafen": "sounds/deafen.ogg",
+    "undeafen": "sounds/undeafen.ogg",
+    "ring": "sounds/ring.ogg",
+    "ringback": "sounds/ringback.ogg",
+    "hover": {
+      "file": "sounds/hover.ogg",
+      "volume": 0.6
+    },
+    "press": "sounds/press.ogg",
+    "menu-open": "sounds/menu-open.ogg",
+    "menu-close": "sounds/menu-close.ogg",
+    "popup-open": "sounds/popup-open.ogg",
+    "popup-close": "sounds/popup-close.ogg",
+    "toggle-on": "sounds/toggle-on.ogg",
+    "toggle-off": "sounds/toggle-off.ogg",
+    "send": "sounds/send.ogg",
+    "reaction-add": "sounds/reaction-add.ogg",
+    "theme-applied": "sounds/theme-applied.ogg"
+  },
+  "layout": {
+    "messages": "flat",
+    "rail_tiles": {
+      "shape": "square",
+      "radius": 16,
+      "hover": "lift",
+      "hover_amount": 2,
+      "pill": true
+    }
+  },
+  "content": {
+    "avatars": {
+      "ring": {
+        "colour": "#00e6a8",
+        "width": 2
+      }
+    }
+  },
+  "chrome": {
+    "labels": {
+      "composer": "Message #{channel}"
+    }
+  },
+  "variants": {
+    "dark": {
+      "base": "yap",
+      "colours": {
+        "hover": "#ffffff14",
+        "row-hover": "#ffffff0d",
+        "active": "#ffffff1f",
+        "shimmer": "#ffffff10",
+        "overlay": "#ffffff",
+        "rail": "#0b0e11d9",
+        "sidebar": "#0e1215d9",
+        "chat": "#101519cc",
+        "panel": "#0e1215d9",
+        "raised": "#182026f2",
+        "field": "#182026",
+        "line": "#ffffff1a",
+        "text": "#f1f6f5",
+        "secondary": "#cfdcd9",
+        "muted": "#a7b7b4",
+        "faint": "#71827f",
+        "link": "#4dffd0",
+        "accent": "#00e6a8",
+        "accent-hover": "#33ffc4",
+        "on-accent": "#00140e",
+        "sunken": "#090c0ee6",
+        "row-selected": "#1c2a2a",
+        "menu": "#141a1ef2",
+        "tooltip": "#0b0e11",
+        "on-tooltip": "#f1f6f5",
+        "live": "#43b581",
+        "loud": "#ffb547",
+        "outline": "#ffffff1a",
+        "outline-chat": "#ffffff1a",
+        "outline-field": "#ffffff1a",
+        "edge": "#090c0ee6",
+        "stage": "#101519cc",
+        "composer": "#182026",
+        "actions": "#182026f2",
+        "account": "#0e1215d9",
+        "code": "#090c0ee6",
+        "embed": "#0e1215d9",
+        "button-default": "#182026",
+        "button-default-hover": "#182026f2",
+        "reply-spine": "#71827f",
+        "avatar": "#71827f",
+        "accent-text": "#4dffd0",
+        "selection": "#00e6a855",
+        "accent-soft": "#00e6a826",
+        "mentioned": "#ffb54714",
+        "mentioned-hover": "#ffb5471f",
+        "mention-chip": "#4dffd0",
+        "focus-ring": "#00e6a8",
+        "row-selected-text": "#f1f6f5"
+      }
+    }
+  }
+}

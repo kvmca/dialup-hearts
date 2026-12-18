@@ -1,0 +1,285 @@
+{
+  "theme_api": 1,
+  "id": "io.github.kvmca.clearvision",
+  "name": "ClearVision Yap",
+  "version": "1.0.0",
+  "description": "ClearVision by NyxIsBad, rebuilt for YapFast: see-through panels over a blue crystal wallpaper, solid blue selected channels and glass menus. Dark and light.",
+  "authors": [
+    "kvmca",
+    "NyxIsBad and the ClearVision contributors"
+  ],
+  "license": "MIT AND CC0-1.0",
+  "source": "https://github.com/kvmca/dialup-hearts/tree/main/themes/clearvision",
+  "preview": [
+    "preview.png"
+  ],
+  "shape": {
+    "button": {
+      "radius": 4
+    },
+    "field": {
+      "radius": 4
+    },
+    "menu": {
+      "radius": 4
+    },
+    "dialog": {
+      "radius": 4
+    },
+    "chip": {
+      "radius": 4
+    },
+    "toast": {
+      "radius": 4
+    },
+    "popout": {
+      "radius": 4
+    },
+    "picker": {
+      "radius": 4
+    },
+    "composer": {
+      "radius": 8
+    },
+    "card": {
+      "radius": 8,
+      "shadow": {
+        "blur": 20,
+        "y": 6,
+        "colour": "#00000055"
+      }
+    },
+    "avatar": {
+      "radius": 50
+    },
+    "row": {
+      "radius": 4,
+      "inset": [
+        8,
+        1
+      ]
+    },
+    "scrollbar": {
+      "radius": 999,
+      "width": 4,
+      "hover_width": 8
+    },
+    "outline_width": 1
+  },
+  "motion": {
+    "quick": 140,
+    "popup": 180,
+    "curve": "ease-out",
+    "hover": "none",
+    "press": "scale",
+    "open": "fade",
+    "close": "reverse"
+  },
+  "art": {
+    "surfaces": {
+      "window": [
+        {
+          "image": "art/sapphire.jpg",
+          "fit": "cover"
+        }
+      ]
+    },
+    "glass": {
+      "surfaces": [
+        "menu",
+        "popout",
+        "picker",
+        "dialog"
+      ],
+      "blur": 16,
+      "opacity": 0.8,
+      "highlight": "#ffffff22",
+      "rim": {
+        "colour": "#2780e655",
+        "width": 1
+      }
+    },
+    "events": {
+      "click": "ripple",
+      "hover": "none",
+      "select": {
+        "effect": "highlighter",
+        "colour": "#2780e6"
+      }
+    },
+    "transition": {
+      "kind": "fade",
+      "duration": 200
+    }
+  },
+  "sounds": {
+    "message": "sounds/message.ogg",
+    "mention": "sounds/mention.ogg",
+    "join": "sounds/join.ogg",
+    "leave": "sounds/leave.ogg",
+    "mute": "sounds/mute.ogg",
+    "unmute": "sounds/unmute.ogg",
+    "deafen": "sounds/deafen.ogg",
+    "undeafen": "sounds/undeafen.ogg",
+    "ring": "sounds/ring.ogg",
+    "ringback": "sounds/ringback.ogg",
+    "hover": {
+      "file": "sounds/hover.ogg",
+      "volume": 0.6
+    },
+    "press": "sounds/press.ogg",
+    "menu-open": "sounds/menu-open.ogg",
+    "menu-close": "sounds/menu-close.ogg",
+    "popup-open": "sounds/popup-open.ogg",
+    "popup-close": "sounds/popup-close.ogg",
+    "toggle-on": "sounds/toggle-on.ogg",
+    "toggle-off": "sounds/toggle-off.ogg",
+    "send": "sounds/send.ogg",
+    "reaction-add": "sounds/reaction-add.ogg",
+    "theme-applied": "sounds/theme-applied.ogg"
+  },
+  "icons": {
+    "hash": "icons/hash.svg",
+    "send-horizontal": "icons/send-horizontal.svg",
+    "settings": "icons/settings.svg",
+    "mic": "icons/mic.svg",
+    "mic-off": "icons/mic-off.svg",
+    "headphones": "icons/headphones.svg",
+    "plus": "icons/plus.svg",
+    "search": "icons/search.svg",
+    "bell": "icons/bell.svg",
+    "pin": "icons/pin.svg",
+    "play": "icons/play.svg",
+    "pause": "icons/pause.svg",
+    "music": "icons/music.svg",
+    "inbox": "icons/inbox.svg",
+    "video": "icons/video.svg",
+    "reply": "icons/reply.svg",
+    "x": "icons/x.svg",
+    "check": "icons/check.svg",
+    "lock": "icons/lock.svg",
+    "link": "icons/link.svg",
+    "image": "icons/image.svg",
+    "folder": "icons/folder.svg",
+    "download": "icons/download.svg",
+    "rules": "icons/rules.svg"
+  },
+  "layout": {
+    "messages": "flat"
+  },
+  "chrome": {
+    "labels": {
+      "composer": "Message #{channel}"
+    }
+  },
+  "variants": {
+    "dark": {
+      "base": "yap",
+      "colours": {
+        "hover": "#ffffff14",
+        "row-hover": "#ffffff0d",
+        "active": "#ffffff1f",
+        "shimmer": "#ffffff10",
+        "overlay": "#ffffff",
+        "rail": "#00000099",
+        "sidebar": "#00000080",
+        "chat": "#00000066",
+        "panel": "#00000080",
+        "raised": "#0d1526f2",
+        "field": "#141c2e",
+        "line": "#ffffff1f",
+        "text": "#fbfbfb",
+        "secondary": "#dcdcde",
+        "muted": "#b4b4bb",
+        "faint": "#86868e",
+        "link": "#6fb2ff",
+        "accent": "#1f6fcf",
+        "accent-hover": "#1e63b3",
+        "on-accent": "#ffffff",
+        "sunken": "#00000099",
+        "row-selected": "#1f6fcf",
+        "row-selected-text": "#ffffff",
+        "menu": "#0d1526f2",
+        "tooltip": "#05080f",
+        "on-tooltip": "#fbfbfb",
+        "live": "#43b581",
+        "loud": "#e24b4b",
+        "outline": "#ffffff1f",
+        "outline-chat": "#ffffff1f",
+        "outline-field": "#ffffff1f",
+        "edge": "#00000099",
+        "stage": "#00000066",
+        "composer": "#141c2e",
+        "actions": "#0d1526f2",
+        "account": "#00000080",
+        "code": "#00000099",
+        "embed": "#00000080",
+        "button-default": "#141c2e",
+        "button-default-hover": "#0d1526f2",
+        "reply-spine": "#86868e",
+        "avatar": "#86868e",
+        "accent-text": "#6fb2ff",
+        "selection": "#1f6fcf55",
+        "accent-soft": "#1f6fcf26",
+        "mentioned": "#e24b4b14",
+        "mentioned-hover": "#e24b4b1f",
+        "mention-chip": "#6fb2ff",
+        "focus-ring": "#1f6fcf"
+      }
+    },
+    "light": {
+      "base": "one-light",
+      "colours": {
+        "hover": "#0000000f",
+        "row-hover": "#0000000a",
+        "active": "#00000017",
+        "shimmer": "#0000000c",
+        "overlay": "#000000",
+        "rail": "#fcfcfcb3",
+        "sidebar": "#fcfcfcc7",
+        "chat": "#fcfcfcd9",
+        "panel": "#fcfcfcc7",
+        "raised": "#ffffff",
+        "field": "#ffffff",
+        "line": "#00000014",
+        "text": "#26262b",
+        "secondary": "#36363c",
+        "muted": "#5d5d66",
+        "faint": "#75757e",
+        "link": "#1e63b3",
+        "accent": "#1f6fcf",
+        "accent-hover": "#1e63b3",
+        "on-accent": "#ffffff",
+        "sunken": "#eef2f8",
+        "row-selected": "#1f6fcf",
+        "row-selected-text": "#ffffff",
+        "tooltip": "#26262b",
+        "on-tooltip": "#ffffff",
+        "live": "#2e8b57",
+        "loud": "#b52a2a",
+        "outline": "#00000014",
+        "outline-chat": "#00000014",
+        "outline-field": "#00000014",
+        "edge": "#eef2f8",
+        "stage": "#fcfcfcd9",
+        "composer": "#ffffff",
+        "menu": "#ffffff",
+        "actions": "#ffffff",
+        "account": "#fcfcfcc7",
+        "code": "#eef2f8",
+        "embed": "#fcfcfcc7",
+        "button-default": "#ffffff",
+        "button-default-hover": "#ffffff",
+        "reply-spine": "#75757e",
+        "avatar": "#75757e",
+        "accent-text": "#1e63b3",
+        "selection": "#1f6fcf55",
+        "accent-soft": "#1f6fcf26",
+        "mentioned": "#b52a2a14",
+        "mentioned-hover": "#b52a2a1f",
+        "mention-chip": "#1e63b3",
+        "focus-ring": "#1f6fcf"
+      }
+    }
+  }
+}

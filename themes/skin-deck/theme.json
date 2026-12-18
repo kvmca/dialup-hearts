@@ -1,0 +1,311 @@
+{
+  "theme_api": 1,
+  "id": "io.github.kvmca.skin-deck",
+  "name": "Skin Deck",
+  "version": "1.0.0",
+  "description": "A 2001 media-player skin as a chat client: brushed-metal panels, green LCD text, a bouncing spectrum analyser under the chat and a chiptune ring with a kick drum.",
+  "authors": [
+    "kvmca"
+  ],
+  "license": "MIT AND CC0-1.0 AND OFL-1.1",
+  "source": "https://github.com/kvmca/dialup-hearts/tree/main/themes/skin-deck",
+  "preview": [
+    "preview.png"
+  ],
+  "shape": {
+    "button": {
+      "radius": 2,
+      "border": 1,
+      "border_colour": "#5c6168"
+    },
+    "field": {
+      "radius": 2
+    },
+    "menu": {
+      "radius": 2
+    },
+    "dialog": {
+      "radius": 2
+    },
+    "chip": {
+      "radius": 2
+    },
+    "toast": {
+      "radius": 2
+    },
+    "popout": {
+      "radius": 2
+    },
+    "picker": {
+      "radius": 2
+    },
+    "composer": {
+      "radius": 2
+    },
+    "card": {
+      "radius": 3,
+      "shadow": {
+        "blur": 0,
+        "x": 2,
+        "y": 2,
+        "colour": "#000000"
+      }
+    },
+    "avatar": {
+      "radius": 4
+    },
+    "row": {
+      "radius": 2,
+      "inset": [
+        8,
+        1
+      ]
+    },
+    "scrollbar": {
+      "radius": 0,
+      "width": 6,
+      "hover_width": 8
+    },
+    "outline_width": 1
+  },
+  "type": {
+    "body": {
+      "font": "fonts/DMMono-Regular.ttf"
+    },
+    "headings": {
+      "font": "fonts/DMMono-Medium.ttf",
+      "weight": 500,
+      "letter_spacing": 1.5
+    },
+    "labels": {
+      "font": "fonts/DMMono-Regular.ttf",
+      "letter_spacing": 1.5
+    }
+  },
+  "spacing": {
+    "density": "compact"
+  },
+  "motion": {
+    "quick": 70,
+    "popup": 100,
+    "curve": "linear",
+    "hover": "none",
+    "press": "scale",
+    "open": "fade",
+    "close": "reverse"
+  },
+  "art": {
+    "surfaces": {
+      "rail": [
+        {
+          "image": "art/brushed.png",
+          "fit": "tile",
+          "opacity": 1
+        }
+      ],
+      "sidebar": [
+        {
+          "image": "art/brushed.png",
+          "fit": "tile",
+          "opacity": 0.55
+        }
+      ],
+      "chat": [
+        {
+          "image": "art/spectrum.png",
+          "fit": "contain",
+          "position": "bottom",
+          "opacity": 0.5,
+          "size": [
+            640,
+            140
+          ],
+          "frames": {
+            "count": 8,
+            "columns": 4,
+            "period": 900
+          }
+        }
+      ]
+    },
+    "overlays": [
+      {
+        "kind": "lcd",
+        "opacity": 0.05,
+        "on": "chat"
+      }
+    ],
+    "text": {
+      "names": {
+        "glow": {
+          "colour": "#7dff6a44",
+          "size": 2
+        }
+      },
+      "headings": {
+        "glow": {
+          "colour": "#7dff6a55",
+          "size": 3
+        }
+      }
+    },
+    "events": {
+      "click": "none",
+      "hover": "none",
+      "select": {
+        "effect": "highlighter",
+        "colour": "#3fdc2b"
+      }
+    },
+    "transition": {
+      "kind": "dissolve",
+      "duration": 120
+    }
+  },
+  "sounds": {
+    "message": "sounds/message.ogg",
+    "mention": "sounds/mention.ogg",
+    "join": "sounds/join.ogg",
+    "leave": "sounds/leave.ogg",
+    "mute": "sounds/mute.ogg",
+    "unmute": "sounds/unmute.ogg",
+    "deafen": "sounds/deafen.ogg",
+    "undeafen": "sounds/undeafen.ogg",
+    "stream-start": "sounds/stream-start.ogg",
+    "stream-stop": "sounds/stream-stop.ogg",
+    "ring": "sounds/ring.ogg",
+    "ringback": "sounds/ringback.ogg",
+    "hover": {
+      "file": "sounds/hover.ogg",
+      "volume": 0.6
+    },
+    "press": "sounds/press.ogg",
+    "menu-open": "sounds/menu-open.ogg",
+    "menu-close": "sounds/menu-close.ogg",
+    "popup-open": "sounds/popup-open.ogg",
+    "popup-close": "sounds/popup-close.ogg",
+    "toggle-on": "sounds/toggle-on.ogg",
+    "toggle-off": "sounds/toggle-off.ogg",
+    "send": "sounds/send.ogg",
+    "reaction-add": "sounds/reaction-add.ogg",
+    "theme-applied": "sounds/theme-applied.ogg"
+  },
+  "icons": {
+    "hash": "icons/hash.svg",
+    "send-horizontal": "icons/send-horizontal.svg",
+    "settings": "icons/settings.svg",
+    "mic": "icons/mic.svg",
+    "mic-off": "icons/mic-off.svg",
+    "headphones": "icons/headphones.svg",
+    "plus": "icons/plus.svg",
+    "search": "icons/search.svg",
+    "bell": "icons/bell.svg",
+    "pin": "icons/pin.svg",
+    "play": "icons/play.svg",
+    "pause": "icons/pause.svg",
+    "music": "icons/music.svg",
+    "inbox": "icons/inbox.svg",
+    "video": "icons/video.svg",
+    "reply": "icons/reply.svg",
+    "x": "icons/x.svg",
+    "check": "icons/check.svg",
+    "lock": "icons/lock.svg",
+    "link": "icons/link.svg",
+    "image": "icons/image.svg",
+    "folder": "icons/folder.svg",
+    "download": "icons/download.svg",
+    "rules": "icons/rules.svg"
+  },
+  "layout": {
+    "messages": "flat",
+    "rail_tiles": {
+      "shape": "square",
+      "radius": 2,
+      "hover": "none"
+    }
+  },
+  "content": {
+    "avatars": {
+      "shape": {
+        "rounded": 4
+      }
+    }
+  },
+  "chrome": {
+    "labels": {
+      "composer": "▶ #{channel}",
+      "typing": "{name} ··· buffering"
+    },
+    "status": {
+      "text": "♪ {channel} · 128kbps · 44kHz · stereo · {typing}",
+      "position": "below"
+    },
+    "time": "HH:MM"
+  },
+  "variants": {
+    "dark": {
+      "base": "graphite",
+      "content": {
+        "names": {
+          "palette": [
+            "#7dff6a",
+            "#e8e83a",
+            "#5fd7ff",
+            "#ff9e4a"
+          ]
+        }
+      },
+      "colours": {
+        "hover": "#ffffff14",
+        "row-hover": "#ffffff0d",
+        "active": "#ffffff1f",
+        "shimmer": "#ffffff10",
+        "overlay": "#ffffff",
+        "rail": "#1c1e21",
+        "sidebar": "#202327",
+        "chat": "#0a0d0a",
+        "panel": "#16181b",
+        "raised": "#2a2e33",
+        "field": "#0f130f",
+        "line": "#3a3f45",
+        "text": "#c8f7bf",
+        "secondary": "#a8d9a0",
+        "muted": "#86b07f",
+        "faint": "#5b7356",
+        "link": "#9dff5c",
+        "accent": "#3fdc2b",
+        "accent-hover": "#62f04f",
+        "on-accent": "#041a00",
+        "sunken": "#121416",
+        "row-selected": "#2a2e33",
+        "tooltip": "#0a0d0a",
+        "on-tooltip": "#7dff6a",
+        "outline-field": "#4a5058",
+        "live": "#3fdc2b",
+        "loud": "#ff9e4a",
+        "outline": "#3a3f45",
+        "outline-chat": "#3a3f45",
+        "edge": "#121416",
+        "stage": "#0a0d0a",
+        "composer": "#0f130f",
+        "menu": "#2a2e33",
+        "actions": "#2a2e33",
+        "account": "#16181b",
+        "code": "#121416",
+        "embed": "#16181b",
+        "button-default": "#0f130f",
+        "button-default-hover": "#2a2e33",
+        "reply-spine": "#5b7356",
+        "avatar": "#5b7356",
+        "accent-text": "#9dff5c",
+        "selection": "#3fdc2b55",
+        "accent-soft": "#3fdc2b26",
+        "mentioned": "#ff9e4a14",
+        "mentioned-hover": "#ff9e4a1f",
+        "mention-chip": "#9dff5c",
+        "focus-ring": "#3fdc2b",
+        "row-selected-text": "#c8f7bf"
+      }
+    }
+  }
+}

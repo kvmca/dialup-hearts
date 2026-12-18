@@ -1,0 +1,324 @@
+{
+  "theme_api": 1,
+  "id": "io.github.kvmca.soft-aluminium",
+  "name": "Soft Aluminium",
+  "version": "1.0.0",
+  "description": "A tidy desktop look: frosted panels over a sunset-dune wallpaper, blue message bubbles, soft shadows, springy motion and gentle marimba chimes. Light and dark.",
+  "authors": [
+    "kvmca"
+  ],
+  "license": "MIT AND CC0-1.0 AND OFL-1.1",
+  "source": "https://github.com/kvmca/dialup-hearts/tree/main/themes/soft-aluminium",
+  "preview": [
+    "preview.png"
+  ],
+  "shape": {
+    "button": {
+      "radius": 7
+    },
+    "field": {
+      "radius": 7
+    },
+    "menu": {
+      "radius": 7
+    },
+    "dialog": {
+      "radius": 7
+    },
+    "chip": {
+      "radius": 7
+    },
+    "toast": {
+      "radius": 7
+    },
+    "popout": {
+      "radius": 7
+    },
+    "picker": {
+      "radius": 7
+    },
+    "composer": {
+      "radius": 18
+    },
+    "card": {
+      "radius": 12,
+      "shadow": {
+        "blur": 30,
+        "y": 10,
+        "colour": "#00000026"
+      }
+    },
+    "avatar": {
+      "radius": 50
+    },
+    "row": {
+      "radius": 6,
+      "inset": [
+        8,
+        1
+      ]
+    },
+    "scrollbar": {
+      "radius": 999,
+      "width": 4,
+      "hover_width": 8
+    },
+    "outline_width": 1,
+    "toggle": {
+      "radius": 999
+    },
+    "actions": {
+      "radius": 8
+    },
+    "tooltip": {
+      "radius": 6
+    }
+  },
+  "type": {
+    "body": {
+      "font": "fonts/Figtree.ttf"
+    },
+    "headings": {
+      "font": "fonts/Figtree.ttf",
+      "weight": 700
+    },
+    "labels": {
+      "font": "fonts/Figtree.ttf",
+      "letter_spacing": 0.2
+    }
+  },
+  "spacing": {
+    "message_group_gap": 10
+  },
+  "motion": {
+    "quick": 180,
+    "popup": 240,
+    "curve": "spring",
+    "hover": "none",
+    "press": "scale",
+    "open": "zoom",
+    "close": "reverse"
+  },
+  "art": {
+    "surfaces": {
+      "window": [
+        {
+          "image": "art/dunes.jpg",
+          "fit": "cover"
+        }
+      ]
+    },
+    "glass": {
+      "surfaces": [
+        "menu",
+        "dialog",
+        "popout",
+        "picker"
+      ],
+      "blur": 30,
+      "opacity": 0.75,
+      "highlight": "#ffffff55",
+      "rim": {
+        "colour": "#ffffff66",
+        "width": 1
+      }
+    },
+    "events": {
+      "click": "none",
+      "hover": "none",
+      "select": {
+        "effect": "highlighter",
+        "colour": "#0a63d6"
+      }
+    },
+    "transition": {
+      "kind": "fade",
+      "duration": 240
+    }
+  },
+  "sounds": {
+    "message": "sounds/message.ogg",
+    "mention": "sounds/mention.ogg",
+    "join": "sounds/join.ogg",
+    "leave": "sounds/leave.ogg",
+    "mute": "sounds/mute.ogg",
+    "unmute": "sounds/unmute.ogg",
+    "deafen": "sounds/deafen.ogg",
+    "undeafen": "sounds/undeafen.ogg",
+    "ring": "sounds/ring.ogg",
+    "ringback": "sounds/ringback.ogg",
+    "hover": {
+      "file": "sounds/hover.ogg",
+      "volume": 0.6
+    },
+    "press": "sounds/press.ogg",
+    "menu-open": "sounds/menu-open.ogg",
+    "menu-close": "sounds/menu-close.ogg",
+    "popup-open": "sounds/popup-open.ogg",
+    "popup-close": "sounds/popup-close.ogg",
+    "toggle-on": "sounds/toggle-on.ogg",
+    "toggle-off": "sounds/toggle-off.ogg",
+    "send": "sounds/send.ogg",
+    "reaction-add": "sounds/reaction-add.ogg",
+    "theme-applied": "sounds/theme-applied.ogg"
+  },
+  "icons": {
+    "hash": "icons/hash.svg",
+    "send-horizontal": "icons/send-horizontal.svg",
+    "settings": "icons/settings.svg",
+    "mic": "icons/mic.svg",
+    "mic-off": "icons/mic-off.svg",
+    "headphones": "icons/headphones.svg",
+    "plus": "icons/plus.svg",
+    "search": "icons/search.svg",
+    "bell": "icons/bell.svg",
+    "pin": "icons/pin.svg",
+    "play": "icons/play.svg",
+    "pause": "icons/pause.svg",
+    "music": "icons/music.svg",
+    "inbox": "icons/inbox.svg",
+    "video": "icons/video.svg",
+    "reply": "icons/reply.svg",
+    "x": "icons/x.svg",
+    "check": "icons/check.svg",
+    "lock": "icons/lock.svg",
+    "link": "icons/link.svg",
+    "image": "icons/image.svg",
+    "folder": "icons/folder.svg",
+    "download": "icons/download.svg",
+    "rules": "icons/rules.svg"
+  },
+  "layout": {
+    "messages": "bubbles",
+    "bubbles": {
+      "max_width": 68,
+      "radius": 18,
+      "own": {
+        "ground": "linear(180deg, #0b6fe0, #0056c2)"
+      },
+      "own_text": "#ffffff"
+    },
+    "rail_tiles": {
+      "shape": "square",
+      "radius": 12,
+      "hover": "lift",
+      "hover_amount": 2
+    }
+  },
+  "chrome": {
+    "labels": {
+      "composer": "Message #{channel}",
+      "typing": "{name} is typing…"
+    }
+  },
+  "variants": {
+    "light": {
+      "base": "one-light",
+      "colours": {
+        "hover": "#0000000f",
+        "row-hover": "#0000000a",
+        "active": "#00000017",
+        "shimmer": "#0000000c",
+        "overlay": "#000000",
+        "rail": "#f5f5f7b3",
+        "sidebar": "#f5f5f7c7",
+        "chat": "#ffffffeb",
+        "panel": "#f5f5f7c7",
+        "raised": "#ffffff",
+        "field": "#ffffff",
+        "line": "#0000001a",
+        "text": "#1d1d1f",
+        "secondary": "#3a3a3c",
+        "muted": "#5e5e63",
+        "faint": "#8e8e93",
+        "link": "#0060c7",
+        "accent": "#0a63d6",
+        "accent-hover": "#1a73e8",
+        "on-accent": "#ffffff",
+        "sunken": "#ececee",
+        "row-selected": "#0a63d6",
+        "row-selected-text": "#ffffff",
+        "tooltip": "#1d1d1f",
+        "on-tooltip": "#ffffff",
+        "live": "#28a745",
+        "loud": "#e08600",
+        "outline": "#0000001a",
+        "outline-chat": "#0000001a",
+        "outline-field": "#0000001a",
+        "edge": "#ececee",
+        "stage": "#ffffffeb",
+        "composer": "#ffffff",
+        "menu": "#ffffff",
+        "actions": "#ffffff",
+        "account": "#f5f5f7c7",
+        "code": "#ececee",
+        "embed": "#f5f5f7c7",
+        "button-default": "#ffffff",
+        "button-default-hover": "#ffffff",
+        "reply-spine": "#8e8e93",
+        "avatar": "#8e8e93",
+        "accent-text": "#0060c7",
+        "selection": "#0a63d655",
+        "accent-soft": "#0a63d626",
+        "mentioned": "#e0860014",
+        "mentioned-hover": "#e086001f",
+        "mention-chip": "#0060c7",
+        "focus-ring": "#0a63d6"
+      }
+    },
+    "dark": {
+      "base": "yap",
+      "colours": {
+        "hover": "#ffffff14",
+        "row-hover": "#ffffff0d",
+        "active": "#ffffff1f",
+        "shimmer": "#ffffff10",
+        "overlay": "#ffffff",
+        "rail": "#1c1c1eb3",
+        "sidebar": "#1c1c1ec7",
+        "chat": "#1c1c1eeb",
+        "panel": "#2c2c2ec7",
+        "raised": "#2c2c2e",
+        "field": "#2c2c2e",
+        "line": "#ffffff1a",
+        "text": "#f5f5f7",
+        "secondary": "#d1d1d6",
+        "muted": "#aeaeb2",
+        "faint": "#7c7c80",
+        "link": "#5eaaff",
+        "accent": "#0a63d6",
+        "accent-hover": "#1a73e8",
+        "on-accent": "#ffffff",
+        "sunken": "#161618",
+        "row-selected": "#0a63d6",
+        "row-selected-text": "#ffffff",
+        "tooltip": "#3a3a3c",
+        "on-tooltip": "#f5f5f7",
+        "live": "#32d74b",
+        "loud": "#ff9f0a",
+        "outline": "#ffffff1a",
+        "outline-chat": "#ffffff1a",
+        "outline-field": "#ffffff1a",
+        "edge": "#161618",
+        "stage": "#1c1c1eeb",
+        "composer": "#2c2c2e",
+        "menu": "#2c2c2e",
+        "actions": "#2c2c2e",
+        "account": "#2c2c2ec7",
+        "code": "#161618",
+        "embed": "#2c2c2ec7",
+        "button-default": "#2c2c2e",
+        "button-default-hover": "#2c2c2e",
+        "reply-spine": "#7c7c80",
+        "avatar": "#7c7c80",
+        "accent-text": "#5eaaff",
+        "selection": "#0a63d655",
+        "accent-soft": "#0a63d626",
+        "mentioned": "#ff9f0a14",
+        "mentioned-hover": "#ff9f0a1f",
+        "mention-chip": "#5eaaff",
+        "focus-ring": "#0a63d6"
+      }
+    }
+  }
+}
