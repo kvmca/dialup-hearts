@@ -1,0 +1,266 @@
+{
+  "theme_api": 1,
+  "id": "io.github.obizsko-cell.scene-kid-checkers",
+  "name": "Scene Kid Checkers",
+  "version": "1.0.0",
+  "description": "Checkerboard slip-ons and a zebra belt. Messages are taped-up scraps, names are cut out of magazines, everything is lime and fuchsia on black.",
+  "authors": [
+    "obizsko-cell"
+  ],
+  "license": "MIT AND CC0-1.0",
+  "source": "https://github.com/obizsko-cell/dialup-hearts/tree/main/themes/scene-kid-checkers",
+  "preview": [
+    "preview.png"
+  ],
+  "shape": {
+    "button": {
+      "radius": 4
+    },
+    "field": {
+      "radius": 4
+    },
+    "composer": {
+      "radius": 4
+    },
+    "card": {
+      "radius": 2,
+      "shadow": {
+        "blur": 0,
+        "x": 4,
+        "y": 4,
+        "colour": "#39ff1455"
+      }
+    },
+    "menu": {
+      "radius": 2
+    },
+    "dialog": {
+      "radius": 2
+    },
+    "chip": {
+      "radius": 2
+    },
+    "avatar": {
+      "radius": 18
+    },
+    "row": {
+      "radius": 2,
+      "inset": [
+        6,
+        1
+      ]
+    },
+    "scrollbar": {
+      "radius": 0,
+      "width": 4,
+      "hover_width": 8
+    },
+    "outline_width": 2,
+    "borders": {
+      "composer": "dashed",
+      "divider": {
+        "style": "dashed",
+        "gap": 4
+      }
+    }
+  },
+  "type": {
+    "headings": {
+      "weight": 900,
+      "letter_spacing": 0.5
+    },
+    "names": {
+      "weight": 700,
+      "style": "ransom",
+      "papers": [
+        [
+          "#39ff14",
+          "#050505"
+        ],
+        [
+          "#ff3fb4",
+          "#050505"
+        ],
+        [
+          "#f4f4f4",
+          "#050505"
+        ],
+        [
+          "#050505",
+          "#f4f4f4"
+        ]
+      ]
+    }
+  },
+  "motion": {
+    "quick": 110,
+    "popup": 150,
+    "curve": "ease-out",
+    "hover": "lift",
+    "press": "scale",
+    "open": "zoom",
+    "close": "reverse"
+  },
+  "art": {
+    "surfaces": {
+      "sidebar": [
+        {
+          "image": "art/checker.png",
+          "fit": "tile",
+          "opacity": 0.6,
+          "drift": [
+            10,
+            10
+          ]
+        }
+      ],
+      "rail": [
+        {
+          "image": "art/zebra.png",
+          "fit": "tile",
+          "opacity": 0.9
+        }
+      ]
+    },
+    "overlays": [
+      {
+        "kind": "grain",
+        "opacity": 0.05
+      }
+    ],
+    "particles": [
+      {
+        "preset": "scraps",
+        "on": "message.sent",
+        "colours": [
+          "#39ff14",
+          "#ff3fb4",
+          "#f4f4f4"
+        ],
+        "count": 14,
+        "from": "send-button",
+        "z": "over"
+      }
+    ],
+    "events": {
+      "click": "ripple",
+      "hover": "none",
+      "select": {
+        "effect": "highlighter",
+        "colour": "#39ff14"
+      },
+      "reaction": "stamp"
+    }
+  },
+  "sounds": {
+    "message": "sounds/message.ogg",
+    "mention": "sounds/mention.ogg",
+    "join": "sounds/join.ogg",
+    "leave": "sounds/leave.ogg",
+    "mute": "sounds/mute.ogg",
+    "unmute": "sounds/unmute.ogg",
+    "deafen": "sounds/deafen.ogg",
+    "undeafen": "sounds/undeafen.ogg",
+    "ring": "sounds/ring.ogg",
+    "ringback": "sounds/ringback.ogg",
+    "hover": {
+      "file": "sounds/hover.ogg",
+      "volume": 0.6
+    },
+    "press": "sounds/press.ogg",
+    "menu-open": "sounds/menu-open.ogg",
+    "menu-close": "sounds/menu-close.ogg",
+    "popup-open": "sounds/popup-open.ogg",
+    "popup-close": "sounds/popup-close.ogg",
+    "toggle-on": "sounds/toggle-on.ogg",
+    "toggle-off": "sounds/toggle-off.ogg",
+    "send": "sounds/send.ogg",
+    "reaction-add": "sounds/reaction-add.ogg",
+    "theme-applied": "sounds/theme-applied.ogg"
+  },
+  "layout": {
+    "messages": "cards",
+    "cards": {
+      "tilt": 1.2,
+      "gap": 10,
+      "padding": 12,
+      "shadow": {
+        "blur": 0,
+        "x": 3,
+        "y": 3,
+        "colour": "#ff3fb466"
+      }
+    }
+  },
+  "chrome": {
+    "labels": {
+      "composer": "scream into #{channel}",
+      "typing": "{name} is typing xD"
+    }
+  },
+  "variants": {
+    "dark": {
+      "base": "yap",
+      "content": {
+        "names": {
+          "palette": [
+            "#39ff14",
+            "#ff3fb4",
+            "#4de8ff",
+            "#fff04d"
+          ]
+        }
+      },
+      "colours": {
+        "hover": "#ffffff14",
+        "row-hover": "#ffffff0d",
+        "active": "#ffffff1f",
+        "shimmer": "#ffffff10",
+        "overlay": "#ffffff",
+        "rail": "#000000",
+        "sidebar": "#0a0a0a",
+        "chat": "#101010",
+        "panel": "#080808",
+        "raised": "#1a1a1a",
+        "field": "#1c1c1c",
+        "line": "#2c2c2c",
+        "text": "#f6f6f6",
+        "secondary": "#d2d2d2",
+        "muted": "#a8a8a8",
+        "faint": "#6e6e6e",
+        "link": "#ff5cc0",
+        "accent": "#39ff14",
+        "accent-hover": "#6bff4d",
+        "on-accent": "#021a00",
+        "live": "#39ff14",
+        "loud": "#ff3fb4",
+        "outline": "#2c2c2c",
+        "outline-chat": "#2c2c2c",
+        "outline-field": "#2c2c2c",
+        "sunken": "#000000",
+        "edge": "#000000",
+        "stage": "#101010",
+        "composer": "#1c1c1c",
+        "menu": "#1a1a1a",
+        "actions": "#1a1a1a",
+        "account": "#080808",
+        "code": "#000000",
+        "embed": "#080808",
+        "tooltip": "#000000",
+        "button-default": "#1c1c1c",
+        "button-default-hover": "#1a1a1a",
+        "reply-spine": "#6e6e6e",
+        "avatar": "#6e6e6e",
+        "accent-text": "#ff5cc0",
+        "selection": "#39ff1455",
+        "accent-soft": "#39ff1426",
+        "mentioned": "#ff3fb414",
+        "mentioned-hover": "#ff3fb41f",
+        "mention-chip": "#ff5cc0",
+        "focus-ring": "#39ff14",
+        "row-selected": "#1a1a1a",
+        "row-selected-text": "#f6f6f6"
+      }
+    }
+  }
+}

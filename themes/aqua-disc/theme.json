@@ -1,0 +1,261 @@
+{
+  "theme_api": 1,
+  "id": "io.github.obizsko-cell.aqua-disc",
+  "name": "Aqua Disc",
+  "version": "1.0.0",
+  "description": "The glossy aqua of a 2005 desktop. Light moves through water behind the chat, bubbles drift up, menus are frosted glass. A light theme.",
+  "authors": [
+    "obizsko-cell"
+  ],
+  "license": "MIT AND CC0-1.0",
+  "source": "https://github.com/obizsko-cell/dialup-hearts/tree/main/themes/aqua-disc",
+  "preview": [
+    "preview.png"
+  ],
+  "shape": {
+    "button": {
+      "radius": 999
+    },
+    "field": {
+      "radius": 12
+    },
+    "composer": {
+      "radius": 18
+    },
+    "card": {
+      "radius": 18,
+      "shadow": {
+        "blur": 24,
+        "y": 8,
+        "colour": "#0a7a9933"
+      }
+    },
+    "menu": {
+      "radius": 14
+    },
+    "dialog": {
+      "radius": 18
+    },
+    "chip": {
+      "radius": 999
+    },
+    "avatar": {
+      "radius": 50
+    },
+    "row": {
+      "radius": 10,
+      "inset": [
+        8,
+        1
+      ]
+    },
+    "toast": {
+      "radius": 16
+    },
+    "popout": {
+      "radius": 16
+    },
+    "picker": {
+      "radius": 16
+    },
+    "scrollbar": {
+      "radius": 999,
+      "width": 4,
+      "hover_width": 8
+    },
+    "outline_width": 1
+  },
+  "motion": {
+    "quick": 160,
+    "popup": 220,
+    "curve": "ease-out",
+    "hover": "lift",
+    "press": "scale",
+    "open": "zoom",
+    "close": "reverse"
+  },
+  "art": {
+    "surfaces": {
+      "chat": [
+        {
+          "image": "art/caustics.jpg",
+          "fit": "cover",
+          "opacity": 0.9,
+          "frames": {
+            "count": 12,
+            "columns": 4,
+            "period": 4200
+          }
+        }
+      ],
+      "rail": [
+        {
+          "image": "art/sky.png",
+          "fit": "cover",
+          "opacity": 1
+        }
+      ],
+      "sidebar": {
+        "texture": "paper",
+        "colour": "#ffffff",
+        "opacity": 0.25,
+        "blend": "screen"
+      }
+    },
+    "glass": {
+      "surfaces": [
+        "menu",
+        "dialog",
+        "popout",
+        "picker"
+      ],
+      "blur": 20,
+      "opacity": 0.78,
+      "highlight": "#ffffff66",
+      "rim": {
+        "colour": "#ffffffaa",
+        "width": 1
+      }
+    },
+    "text": {
+      "headings": {
+        "shadow": {
+          "blur": 0,
+          "x": 0,
+          "y": 1,
+          "colour": "#ffffffcc"
+        }
+      }
+    },
+    "particles": [
+      {
+        "preset": "bubbles",
+        "on": "ambient",
+        "colours": [
+          "#ffffffaa",
+          "#bdf0ff99"
+        ],
+        "count": 16,
+        "from": "window",
+        "z": "under"
+      },
+      {
+        "preset": "bubbles",
+        "on": "message.sent",
+        "colours": [
+          "#ffffff",
+          "#7fe3ff"
+        ],
+        "count": 12,
+        "from": "send-button",
+        "z": "over"
+      }
+    ],
+    "events": {
+      "click": "ripple",
+      "hover": "gloss",
+      "select": {
+        "effect": "highlighter",
+        "colour": "#2bb3e0"
+      },
+      "reaction": "stamp"
+    },
+    "transition": {
+      "kind": "fade",
+      "duration": 260
+    }
+  },
+  "sounds": {
+    "message": "sounds/message.ogg",
+    "mention": "sounds/mention.ogg",
+    "join": "sounds/join.ogg",
+    "leave": "sounds/leave.ogg",
+    "mute": "sounds/mute.ogg",
+    "unmute": "sounds/unmute.ogg",
+    "deafen": "sounds/deafen.ogg",
+    "undeafen": "sounds/undeafen.ogg",
+    "ring": "sounds/ring.ogg",
+    "ringback": "sounds/ringback.ogg",
+    "hover": {
+      "file": "sounds/hover.ogg",
+      "volume": 0.6
+    },
+    "press": "sounds/press.ogg",
+    "menu-open": "sounds/menu-open.ogg",
+    "menu-close": "sounds/menu-close.ogg",
+    "popup-open": "sounds/popup-open.ogg",
+    "popup-close": "sounds/popup-close.ogg",
+    "toggle-on": "sounds/toggle-on.ogg",
+    "toggle-off": "sounds/toggle-off.ogg",
+    "send": "sounds/send.ogg",
+    "reaction-add": "sounds/reaction-add.ogg",
+    "theme-applied": "sounds/theme-applied.ogg"
+  },
+  "layout": {
+    "messages": "bubbles",
+    "bubbles": {
+      "max_width": 72,
+      "radius": 18,
+      "own": {
+        "ground": "linear(180deg, #9cecff, #3fc0e8)"
+      },
+      "own_text": "#032b38"
+    }
+  },
+  "variants": {
+    "light": {
+      "base": "one-light",
+      "colours": {
+        "hover": "#0000000f",
+        "row-hover": "#0000000a",
+        "active": "#00000017",
+        "shimmer": "#0000000c",
+        "overlay": "#000000",
+        "rail": "linear(180deg, #6fd0ef, #1c8fbd)",
+        "sidebar": "linear(180deg, #f1fcff, #cdeff9)",
+        "chat": "#eefaff",
+        "panel": "#e3f6fc",
+        "raised": "#ffffff",
+        "field": "#ffffff",
+        "line": "#b5dfec",
+        "text": "#0c2b36",
+        "secondary": "#1f4b5a",
+        "muted": "#3d6573",
+        "faint": "#6f939f",
+        "link": "#0067a0",
+        "accent": "#0a7a99",
+        "accent-hover": "#0b8bb0",
+        "on-accent": "#ffffff",
+        "sunken": "#d4eff8",
+        "tooltip": "#0c2b36",
+        "on-tooltip": "#ffffff",
+        "live": "#1a9e5a",
+        "loud": "#d9822b",
+        "outline": "#b5dfec",
+        "outline-chat": "#b5dfec",
+        "outline-field": "#b5dfec",
+        "edge": "#d4eff8",
+        "stage": "#eefaff",
+        "composer": "#ffffff",
+        "menu": "#ffffff",
+        "actions": "#ffffff",
+        "account": "#e3f6fc",
+        "code": "#d4eff8",
+        "embed": "#e3f6fc",
+        "button-default": "#ffffff",
+        "button-default-hover": "#ffffff",
+        "reply-spine": "#6f939f",
+        "avatar": "#6f939f",
+        "accent-text": "#0067a0",
+        "selection": "#0a7a9955",
+        "accent-soft": "#0a7a9926",
+        "mentioned": "#d9822b14",
+        "mentioned-hover": "#d9822b1f",
+        "mention-chip": "#0067a0",
+        "focus-ring": "#0a7a99",
+        "row-selected": "#d4eff8",
+        "row-selected-text": "#0c2b36"
+      }
+    }
+  }
+}

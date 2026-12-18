@@ -1,0 +1,237 @@
+{
+  "theme_api": 1,
+  "id": "io.github.obizsko-cell.uh-oh-98",
+  "name": "Uh-Oh 98",
+  "version": "1.0.0",
+  "description": "Dial-up pager vibes: grey bevelled windows on a teal desktop, a navy title bar, IRC-style lines and a cartoon two-note chirp for every message.",
+  "authors": [
+    "obizsko-cell"
+  ],
+  "license": "MIT AND CC0-1.0",
+  "source": "https://github.com/obizsko-cell/dialup-hearts/tree/main/themes/uh-oh-98",
+  "preview": [
+    "preview.png"
+  ],
+  "shape": {
+    "button": {
+      "radius": 0,
+      "border": 2,
+      "border_colour": "#808080"
+    },
+    "field": {
+      "radius": 0
+    },
+    "composer": {
+      "radius": 0
+    },
+    "card": {
+      "radius": 0,
+      "shadow": {
+        "blur": 0,
+        "x": 2,
+        "y": 2,
+        "colour": "#000000"
+      }
+    },
+    "menu": {
+      "radius": 0
+    },
+    "dialog": {
+      "radius": 0
+    },
+    "chip": {
+      "radius": 0
+    },
+    "toggle": {
+      "radius": 0
+    },
+    "avatar": {
+      "radius": 0
+    },
+    "row": {
+      "radius": 0
+    },
+    "toast": {
+      "radius": 0
+    },
+    "popout": {
+      "radius": 0
+    },
+    "picker": {
+      "radius": 0
+    },
+    "actions": {
+      "radius": 0
+    },
+    "tooltip": {
+      "radius": 0
+    },
+    "scrollbar": {
+      "radius": 0,
+      "width": 8,
+      "hover_width": 8
+    },
+    "header": {
+      "ground": "#000080",
+      "text": "#ffffff"
+    },
+    "outline_width": 1,
+    "radii": {
+      "small": 0,
+      "medium": 0,
+      "large": 0
+    }
+  },
+  "type": {
+    "body": {
+      "size": 14
+    },
+    "headings": {
+      "weight": 700
+    }
+  },
+  "spacing": {
+    "density": "compact"
+  },
+  "motion": {
+    "quick": 0,
+    "popup": 0,
+    "curve": "linear",
+    "hover": "none",
+    "press": "none",
+    "open": "none",
+    "close": "none"
+  },
+  "art": {
+    "text": {
+      "headings": {
+        "shadow": {
+          "blur": 0,
+          "x": 1,
+          "y": 1,
+          "colour": "#00000099"
+        }
+      }
+    }
+  },
+  "sounds": {
+    "message": "sounds/message.ogg",
+    "mention": "sounds/mention.ogg",
+    "join": "sounds/join.ogg",
+    "leave": "sounds/leave.ogg",
+    "mute": "sounds/mute.ogg",
+    "unmute": "sounds/unmute.ogg",
+    "deafen": "sounds/deafen.ogg",
+    "undeafen": "sounds/undeafen.ogg",
+    "ring": "sounds/ring.ogg",
+    "ringback": "sounds/ringback.ogg",
+    "hover": {
+      "file": "sounds/hover.ogg",
+      "volume": 0.6
+    },
+    "press": "sounds/press.ogg",
+    "menu-open": "sounds/menu-open.ogg",
+    "menu-close": "sounds/menu-close.ogg",
+    "popup-open": "sounds/popup-open.ogg",
+    "popup-close": "sounds/popup-close.ogg",
+    "toggle-on": "sounds/toggle-on.ogg",
+    "toggle-off": "sounds/toggle-off.ogg",
+    "send": "sounds/send.ogg",
+    "reaction-add": "sounds/reaction-add.ogg",
+    "theme-applied": "sounds/theme-applied.ogg"
+  },
+  "layout": {
+    "messages": "irc",
+    "irc": {
+      "time_width": 52,
+      "nick_width": 120,
+      "separator": ":",
+      "rule": false
+    },
+    "rail_tiles": {
+      "shape": "square",
+      "radius": 0,
+      "hover": "none"
+    }
+  },
+  "content": {
+    "avatars": {
+      "shape": {
+        "rounded": 0
+      }
+    }
+  },
+  "chrome": {
+    "labels": {
+      "composer": "Send message to #{channel}",
+      "typing": "{name} is typing"
+    },
+    "time": "HH:MM"
+  },
+  "variants": {
+    "light": {
+      "base": "one-light",
+      "content": {
+        "names": {
+          "palette": [
+            "#c00000",
+            "#006400",
+            "#000080",
+            "#800080"
+          ]
+        }
+      },
+      "colours": {
+        "hover": "#0000000f",
+        "row-hover": "#0000000a",
+        "active": "#00008026",
+        "shimmer": "#0000000c",
+        "overlay": "#000000",
+        "rail": "#008080",
+        "sidebar": "#c0c0c0",
+        "chat": "#ffffff",
+        "panel": "#c0c0c0",
+        "raised": "#c0c0c0",
+        "field": "#ffffff",
+        "line": "#808080",
+        "text": "#000000",
+        "secondary": "#1a1a1a",
+        "muted": "#3a3a3a",
+        "faint": "#5a5a5a",
+        "link": "#0000ee",
+        "accent": "#000080",
+        "accent-hover": "#1010a0",
+        "on-accent": "#ffffff",
+        "sunken": "#a8a8a8",
+        "tooltip": "#ffffe1",
+        "on-tooltip": "#000000",
+        "row-selected": "#000080",
+        "row-selected-text": "#ffffff",
+        "selection": "#00008066",
+        "outline": "#808080",
+        "outline-field": "#404040",
+        "button-default": "#c0c0c0",
+        "button-default-hover": "#d4d0c8",
+        "live": "#008000",
+        "loud": "#c00000",
+        "outline-chat": "#808080",
+        "edge": "#a8a8a8",
+        "stage": "#ffffff",
+        "composer": "#ffffff",
+        "menu": "#c0c0c0",
+        "actions": "#c0c0c0",
+        "account": "#c0c0c0",
+        "code": "#a8a8a8",
+        "embed": "#c0c0c0",
+        "reply-spine": "#5a5a5a",
+        "avatar": "#5a5a5a",
+        "accent-text": "#0000ee",
+        "accent-soft": "#00008026",
+        "mentioned": "#c0000014",
+        "mentioned-hover": "#c000001f",
+        "mention-chip": "#0000ee",
+        "focus-ring": "#000080"
+      }
+    }
+  }
+}

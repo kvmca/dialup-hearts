@@ -1,0 +1,6 @@
+The theme files in this folder (theme.json and the pictures in art/) are
+under the MIT licence, see LICENSE in the repository root.
+
+Sounds in sounds/ are either made by tools/build.py (synthesised, MIT) or
+edited from Kenney's audio packs (www.kenney.nl), which are CC0 1.0:
+https://creativecommons.org/publicdomain/zero/1.0/

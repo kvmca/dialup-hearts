@@ -1,0 +1,326 @@
+{
+  "theme_api": 1,
+  "id": "io.github.obizsko-cell.mascara-rain",
+  "name": "Mascara Rain",
+  "version": "1.0.0",
+  "description": "Black eyeliner, pink rain sliding down the chat, scanlines and broken-glass notification sounds. For 3am playlists.",
+  "authors": [
+    "obizsko-cell"
+  ],
+  "license": "MIT AND CC0-1.0",
+  "source": "https://github.com/obizsko-cell/dialup-hearts/tree/main/themes/mascara-rain",
+  "preview": [
+    "preview.png"
+  ],
+  "shape": {
+    "button": {
+      "radius": 2
+    },
+    "field": {
+      "radius": 2
+    },
+    "composer": {
+      "radius": 2
+    },
+    "card": {
+      "radius": 4,
+      "shadow": {
+        "blur": 30,
+        "y": 10,
+        "colour": "#ff2e8822"
+      }
+    },
+    "menu": {
+      "radius": 3
+    },
+    "dialog": {
+      "radius": 4
+    },
+    "chip": {
+      "radius": 2
+    },
+    "avatar": {
+      "radius": 50
+    },
+    "row": {
+      "radius": 2,
+      "inset": [
+        6,
+        1
+      ]
+    },
+    "toast": {
+      "radius": 3
+    },
+    "popout": {
+      "radius": 3
+    },
+    "picker": {
+      "radius": 4
+    },
+    "scrollbar": {
+      "radius": 0,
+      "width": 2,
+      "hover_width": 6
+    },
+    "outline_width": 1,
+    "borders": {
+      "divider": {
+        "style": "dashed",
+        "gap": 5
+      }
+    }
+  },
+  "type": {
+    "headings": {
+      "weight": 800,
+      "letter_spacing": 0.6
+    },
+    "labels": {
+      "letter_spacing": 1.4
+    }
+  },
+  "motion": {
+    "quick": 120,
+    "popup": 170,
+    "curve": "ease-out",
+    "hover": "lift",
+    "press": "scale",
+    "open": "fade",
+    "close": "reverse"
+  },
+  "effects": {
+    "channel.name": {
+      "effect": "decrypt",
+      "duration": 420
+    }
+  },
+  "art": {
+    "surfaces": {
+      "chat": [
+        {
+          "image": "art/rain.png",
+          "fit": "cover",
+          "opacity": 0.5,
+          "frames": {
+            "count": 8,
+            "columns": 4,
+            "period": 720
+          }
+        }
+      ],
+      "sidebar": [
+        {
+          "image": "art/smear.png",
+          "fit": "cover",
+          "position": "bottom",
+          "opacity": 0.9
+        }
+      ],
+      "rail": {
+        "texture": "grain",
+        "colour": "#ff2e88",
+        "opacity": 0.05
+      },
+      "account": {
+        "texture": "noise",
+        "colour": "#000000",
+        "opacity": 0.3
+      }
+    },
+    "overlays": [
+      {
+        "kind": "vignette",
+        "opacity": 0.45
+      },
+      {
+        "kind": "scanlines",
+        "size": 3,
+        "opacity": 0.05,
+        "on": "chat"
+      }
+    ],
+    "text": {
+      "names": {
+        "glow": {
+          "colour": "#ff2e8866",
+          "size": 2
+        }
+      },
+      "headings": {
+        "shadow": {
+          "blur": 0,
+          "x": 1,
+          "y": 1,
+          "colour": "#ff2e8899"
+        }
+      }
+    },
+    "particles": [
+      {
+        "preset": "scraps",
+        "on": "message.sent",
+        "colours": [
+          "#ff2e88",
+          "#111111",
+          "#f2eef0"
+        ],
+        "count": 12,
+        "from": "send-button",
+        "z": "over"
+      },
+      {
+        "preset": "dust",
+        "on": "ambient",
+        "colours": [
+          "#ff2e8855",
+          "#ffffff33"
+        ],
+        "count": 6,
+        "from": "window",
+        "z": "under"
+      }
+    ],
+    "events": {
+      "click": "ripple",
+      "hover": "none",
+      "select": {
+        "effect": "highlighter",
+        "colour": "#ff2e88"
+      },
+      "reaction": "stamp"
+    },
+    "transition": {
+      "kind": "dissolve",
+      "duration": 240
+    }
+  },
+  "sounds": {
+    "message": "sounds/message.ogg",
+    "mention": "sounds/mention.ogg",
+    "join": "sounds/join.ogg",
+    "leave": "sounds/leave.ogg",
+    "mute": "sounds/mute.ogg",
+    "unmute": "sounds/unmute.ogg",
+    "deafen": "sounds/deafen.ogg",
+    "undeafen": "sounds/undeafen.ogg",
+    "ring": "sounds/ring.ogg",
+    "ringback": "sounds/ringback.ogg",
+    "hover": {
+      "file": "sounds/hover.ogg",
+      "volume": 0.6
+    },
+    "press": "sounds/press.ogg",
+    "menu-open": "sounds/menu-open.ogg",
+    "menu-close": "sounds/menu-close.ogg",
+    "popup-open": "sounds/popup-open.ogg",
+    "popup-close": "sounds/popup-close.ogg",
+    "toggle-on": "sounds/toggle-on.ogg",
+    "toggle-off": "sounds/toggle-off.ogg",
+    "send": "sounds/send.ogg",
+    "reaction-add": "sounds/reaction-add.ogg",
+    "theme-applied": "sounds/theme-applied.ogg"
+  },
+  "layout": {
+    "messages": "flat",
+    "members": "right",
+    "channel_rows": {
+      "selected": {
+        "underline": {
+          "colour": "#ff2e88",
+          "width": 2,
+          "offset": 2
+        }
+      },
+      "headers": {
+        "case": "upper"
+      }
+    }
+  },
+  "content": {
+    "names": {
+      "colours": "clamp"
+    },
+    "avatars": {
+      "ring": {
+        "colour": "#ff2e88",
+        "width": 2
+      }
+    }
+  },
+  "chrome": {
+    "labels": {
+      "composer": "Message #{channel}",
+      "typing": "{name} is typing… brace yourself"
+    },
+    "prefix": {
+      "channel": ""
+    },
+    "time": "HH:MM"
+  },
+  "variants": {
+    "dark": {
+      "base": "yap",
+      "content": {
+        "names": {
+          "palette": [
+            "#ff2e88",
+            "#ff7ab6",
+            "#c9c0c6",
+            "#b18cff"
+          ]
+        }
+      },
+      "colours": {
+        "hover": "#ffffff14",
+        "row-hover": "#ffffff0d",
+        "active": "#ffffff1f",
+        "shimmer": "#ffffff10",
+        "overlay": "#ffffff",
+        "rail": "#09080b",
+        "sidebar": "#111014",
+        "chat": "#16151a",
+        "panel": "#0e0d11",
+        "raised": "#1e1c23",
+        "field": "#211f27",
+        "line": "#2a2730",
+        "text": "#f4eef2",
+        "secondary": "#cfc4cc",
+        "muted": "#a69aa4",
+        "faint": "#73697a",
+        "link": "#ff8cc0",
+        "accent": "#ff2e88",
+        "accent-hover": "#ff5aa2",
+        "on-accent": "#16040d",
+        "live": "#5ef0b0",
+        "loud": "#ff2e88",
+        "outline": "#2a2730",
+        "outline-chat": "#2a2730",
+        "outline-field": "#2a2730",
+        "sunken": "#09080b",
+        "edge": "#09080b",
+        "stage": "#16151a",
+        "composer": "#211f27",
+        "menu": "#1e1c23",
+        "actions": "#1e1c23",
+        "account": "#0e0d11",
+        "code": "#09080b",
+        "embed": "#0e0d11",
+        "tooltip": "#09080b",
+        "button-default": "#211f27",
+        "button-default-hover": "#1e1c23",
+        "reply-spine": "#73697a",
+        "avatar": "#73697a",
+        "accent-text": "#ff8cc0",
+        "selection": "#ff2e8855",
+        "accent-soft": "#ff2e8826",
+        "mentioned": "#ff2e8814",
+        "mentioned-hover": "#ff2e881f",
+        "mention-chip": "#ff8cc0",
+        "focus-ring": "#ff2e88",
+        "row-selected": "#1e1c23",
+        "row-selected-text": "#f4eef2"
+      }
+    }
+  }
+}

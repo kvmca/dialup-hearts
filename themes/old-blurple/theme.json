@@ -1,0 +1,181 @@
+{
+  "theme_api": 1,
+  "id": "io.github.obizsko-cell.old-blurple",
+  "name": "Old Blurple",
+  "version": "1.0.0",
+  "description": "The grey-and-blurple chat client look from around 2017, before everything got darker. Soft blips instead of the new sounds, no effects, no fuss.",
+  "authors": [
+    "obizsko-cell"
+  ],
+  "license": "MIT AND CC0-1.0",
+  "source": "https://github.com/obizsko-cell/dialup-hearts/tree/main/themes/old-blurple",
+  "preview": [
+    "preview.png"
+  ],
+  "shape": {
+    "button": {
+      "radius": 3
+    },
+    "field": {
+      "radius": 3
+    },
+    "composer": {
+      "radius": 8
+    },
+    "card": {
+      "radius": 5,
+      "shadow": {
+        "blur": 16,
+        "y": 4,
+        "colour": "#0000005c"
+      }
+    },
+    "menu": {
+      "radius": 4
+    },
+    "dialog": {
+      "radius": 5
+    },
+    "chip": {
+      "radius": 3
+    },
+    "avatar": {
+      "radius": 50
+    },
+    "row": {
+      "radius": 3,
+      "inset": [
+        8,
+        1
+      ]
+    },
+    "toast": {
+      "radius": 5
+    },
+    "popout": {
+      "radius": 5
+    },
+    "picker": {
+      "radius": 5
+    },
+    "label": {
+      "case": "upper"
+    },
+    "scrollbar": {
+      "radius": 4,
+      "width": 8,
+      "hover_width": 8
+    },
+    "outline_width": 1
+  },
+  "type": {
+    "labels": {
+      "letter_spacing": 0.5
+    }
+  },
+  "motion": {
+    "quick": 100,
+    "popup": 120,
+    "curve": "ease-out",
+    "hover": "none",
+    "press": "none",
+    "open": "fade",
+    "close": "reverse"
+  },
+  "sounds": {
+    "message": "sounds/message.ogg",
+    "mention": "sounds/mention.ogg",
+    "join": "sounds/join.ogg",
+    "leave": "sounds/leave.ogg",
+    "mute": "sounds/mute.ogg",
+    "unmute": "sounds/unmute.ogg",
+    "deafen": "sounds/deafen.ogg",
+    "undeafen": "sounds/undeafen.ogg",
+    "ring": "sounds/ring.ogg",
+    "ringback": "sounds/ringback.ogg",
+    "hover": {
+      "file": "sounds/hover.ogg",
+      "volume": 0.6
+    },
+    "press": "sounds/press.ogg",
+    "menu-open": "sounds/menu-open.ogg",
+    "menu-close": "sounds/menu-close.ogg",
+    "popup-open": "sounds/popup-open.ogg",
+    "popup-close": "sounds/popup-close.ogg",
+    "toggle-on": "sounds/toggle-on.ogg",
+    "toggle-off": "sounds/toggle-off.ogg",
+    "send": "sounds/send.ogg",
+    "reaction-add": "sounds/reaction-add.ogg",
+    "theme-applied": "sounds/theme-applied.ogg"
+  },
+  "layout": {
+    "messages": "flat",
+    "rail_tiles": {
+      "shape": "circle",
+      "width": 50,
+      "height": 50,
+      "gap": 10,
+      "pill": true
+    }
+  },
+  "chrome": {
+    "labels": {
+      "composer": "Message #{channel}"
+    }
+  },
+  "variants": {
+    "dark": {
+      "base": "graphite",
+      "colours": {
+        "hover": "#4f545c29",
+        "row-hover": "#32353b",
+        "active": "#4f545c52",
+        "shimmer": "#ffffff10",
+        "overlay": "#ffffff",
+        "rail": "#202225",
+        "sidebar": "#2f3136",
+        "chat": "#36393f",
+        "panel": "#2f3136",
+        "raised": "#18191c",
+        "field": "#40444b",
+        "line": "#202225",
+        "text": "#dcddde",
+        "secondary": "#b9bbbe",
+        "muted": "#b3b6ba",
+        "faint": "#72767d",
+        "link": "#4cc6ff",
+        "accent": "#5b6eae",
+        "accent-hover": "#677bc4",
+        "on-accent": "#ffffff",
+        "account": "#292b2f",
+        "sunken": "#202225",
+        "composer": "#40444b",
+        "tooltip": "#18191c",
+        "accent-text": "#8ea1e1",
+        "mention-chip": "#8ea1e1",
+        "mentioned": "#faa61a0d",
+        "mentioned-hover": "#faa61a14",
+        "live": "#43b581",
+        "loud": "#faa61a",
+        "outline": "#202225",
+        "outline-chat": "#202225",
+        "outline-field": "#202225",
+        "edge": "#202225",
+        "stage": "#36393f",
+        "menu": "#18191c",
+        "actions": "#18191c",
+        "code": "#202225",
+        "embed": "#2f3136",
+        "button-default": "#40444b",
+        "button-default-hover": "#18191c",
+        "reply-spine": "#72767d",
+        "avatar": "#72767d",
+        "selection": "#7289da55",
+        "accent-soft": "#7289da26",
+        "focus-ring": "#7289da",
+        "row-selected": "#18191c",
+        "row-selected-text": "#dcddde"
+      }
+    }
+  }
+}

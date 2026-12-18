@@ -1,0 +1,294 @@
+{
+  "theme_api": 1,
+  "id": "io.github.obizsko-cell.static-heartbeat",
+  "name": "Static Heartbeat",
+  "version": "1.0.0",
+  "description": "A taped-over VHS of a breakup. Tracking noise rolls down the chat, an ECG ticks under the channels and the red light pulses like a pulse.",
+  "authors": [
+    "obizsko-cell"
+  ],
+  "license": "MIT AND CC0-1.0",
+  "source": "https://github.com/obizsko-cell/dialup-hearts/tree/main/themes/static-heartbeat",
+  "preview": [
+    "preview.png"
+  ],
+  "shape": {
+    "button": {
+      "radius": 0
+    },
+    "field": {
+      "radius": 0
+    },
+    "composer": {
+      "radius": 0
+    },
+    "card": {
+      "radius": 0
+    },
+    "menu": {
+      "radius": 0
+    },
+    "dialog": {
+      "radius": 0
+    },
+    "chip": {
+      "radius": 0
+    },
+    "avatar": {
+      "radius": 8
+    },
+    "row": {
+      "radius": 0
+    },
+    "toast": {
+      "radius": 0
+    },
+    "popout": {
+      "radius": 0
+    },
+    "picker": {
+      "radius": 0
+    },
+    "scrollbar": {
+      "radius": 0,
+      "width": 3,
+      "hover_width": 6
+    },
+    "outline_width": 1,
+    "borders": {
+      "panes": {
+        "style": "dotted",
+        "gap": 3
+      }
+    }
+  },
+  "type": {
+    "headings": {
+      "weight": 700,
+      "letter_spacing": 2
+    },
+    "labels": {
+      "letter_spacing": 2
+    }
+  },
+  "motion": {
+    "quick": 90,
+    "popup": 140,
+    "curve": "linear",
+    "hover": "none",
+    "press": "scale",
+    "open": "fade",
+    "close": "reverse"
+  },
+  "effects": {
+    "channel.name": {
+      "effect": "decrypt",
+      "duration": 600
+    }
+  },
+  "art": {
+    "surfaces": {
+      "chat": [
+        {
+          "image": "art/vhs.png",
+          "fit": "cover",
+          "opacity": 0.6,
+          "frames": {
+            "count": 8,
+            "columns": 4,
+            "period": 1100
+          }
+        }
+      ],
+      "sidebar": [
+        {
+          "image": "art/ecg.png",
+          "fit": "contain",
+          "position": "bottom",
+          "opacity": 0.8,
+          "size": [
+            600,
+            80
+          ],
+          "drift": [
+            -40,
+            0
+          ],
+          "reserve": {
+            "bottom": 20
+          }
+        }
+      ]
+    },
+    "overlays": [
+      {
+        "kind": "lcd",
+        "opacity": 0.04,
+        "on": "chat"
+      },
+      {
+        "kind": "flare",
+        "colour": "#ff2d55",
+        "opacity": 0.2,
+        "size": 150,
+        "at": [
+          0.98,
+          0.03
+        ],
+        "period": 1000
+      },
+      {
+        "kind": "vignette",
+        "opacity": 0.5
+      }
+    ],
+    "text": {
+      "names": {
+        "glow": {
+          "colour": "#ff2d5566",
+          "size": 3
+        }
+      },
+      "headings": {
+        "glow": {
+          "colour": "#ff2d5555",
+          "size": 3
+        }
+      }
+    },
+    "particles": [
+      {
+        "preset": "dust",
+        "on": "message.sent",
+        "colours": [
+          "#ff2d55",
+          "#ffffff"
+        ],
+        "count": 10,
+        "from": "composer",
+        "z": "under"
+      }
+    ],
+    "events": {
+      "click": "none",
+      "hover": "none",
+      "name_hover": "decrypt",
+      "select": {
+        "effect": "highlighter",
+        "colour": "#ff2d55"
+      },
+      "reaction": "stamp"
+    },
+    "transition": {
+      "kind": "dissolve",
+      "duration": 200
+    }
+  },
+  "sounds": {
+    "message": "sounds/message.ogg",
+    "mention": "sounds/mention.ogg",
+    "join": "sounds/join.ogg",
+    "leave": "sounds/leave.ogg",
+    "mute": "sounds/mute.ogg",
+    "unmute": "sounds/unmute.ogg",
+    "deafen": "sounds/deafen.ogg",
+    "undeafen": "sounds/undeafen.ogg",
+    "stream-start": "sounds/stream-start.ogg",
+    "stream-stop": "sounds/stream-stop.ogg",
+    "ring": "sounds/ring.ogg",
+    "ringback": "sounds/ringback.ogg",
+    "hover": {
+      "file": "sounds/hover.ogg",
+      "volume": 0.6
+    },
+    "press": "sounds/press.ogg",
+    "menu-open": "sounds/menu-open.ogg",
+    "menu-close": "sounds/menu-close.ogg",
+    "popup-open": "sounds/popup-open.ogg",
+    "popup-close": "sounds/popup-close.ogg",
+    "toggle-on": "sounds/toggle-on.ogg",
+    "toggle-off": "sounds/toggle-off.ogg",
+    "send": "sounds/send.ogg",
+    "reaction-add": "sounds/reaction-add.ogg",
+    "theme-applied": "sounds/theme-applied.ogg"
+  },
+  "layout": {
+    "messages": "flat"
+  },
+  "chrome": {
+    "labels": {
+      "composer": "REC ● #{channel}",
+      "typing": "{name} … ▮▮"
+    },
+    "status": {
+      "text": "PLAY ▶ {channel} · {typing}",
+      "position": "below"
+    },
+    "time": "HH:MM"
+  },
+  "variants": {
+    "dark": {
+      "base": "yap",
+      "content": {
+        "names": {
+          "palette": [
+            "#ff2d55",
+            "#ff8fa6",
+            "#c6a7ff",
+            "#ffe08a"
+          ]
+        }
+      },
+      "colours": {
+        "hover": "#ffffff14",
+        "row-hover": "#ffffff0d",
+        "active": "#ffffff1f",
+        "shimmer": "#ffffff10",
+        "overlay": "#ffffff",
+        "rail": "#060207",
+        "sidebar": "#0d0510",
+        "chat": "#110812",
+        "panel": "#0a040c",
+        "raised": "#1d0c1d",
+        "field": "#200e20",
+        "line": "#2f1630",
+        "text": "#ffeef3",
+        "secondary": "#e8c3cf",
+        "muted": "#bb97a3",
+        "faint": "#7d5866",
+        "link": "#ff96ab",
+        "accent": "#ff2d55",
+        "accent-hover": "#ff5878",
+        "on-accent": "#1a0006",
+        "live": "#66ffcc",
+        "loud": "#ffcf5a",
+        "outline": "#2f1630",
+        "outline-chat": "#2f1630",
+        "outline-field": "#2f1630",
+        "sunken": "#060207",
+        "edge": "#060207",
+        "stage": "#110812",
+        "composer": "#200e20",
+        "menu": "#1d0c1d",
+        "actions": "#1d0c1d",
+        "account": "#0a040c",
+        "code": "#060207",
+        "embed": "#0a040c",
+        "tooltip": "#060207",
+        "button-default": "#200e20",
+        "button-default-hover": "#1d0c1d",
+        "reply-spine": "#7d5866",
+        "avatar": "#7d5866",
+        "accent-text": "#ff96ab",
+        "selection": "#ff2d5555",
+        "accent-soft": "#ff2d5526",
+        "mentioned": "#ffcf5a14",
+        "mentioned-hover": "#ffcf5a1f",
+        "mention-chip": "#ff96ab",
+        "focus-ring": "#ff2d55",
+        "row-selected": "#1d0c1d",
+        "row-selected-text": "#ffeef3"
+      }
+    }
+  }
+}

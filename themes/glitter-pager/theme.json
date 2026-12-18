@@ -1,0 +1,329 @@
+{
+  "theme_api": 1,
+  "id": "io.github.obizsko-cell.glitter-pager",
+  "name": "Glitter Pager",
+  "version": "1.0.0",
+  "description": "Bubblegum chrome from a 2003 sticker book. Twinkling stars behind the chat, foil cards, gradient bubbles and a polyphonic ringtone.",
+  "authors": [
+    "obizsko-cell"
+  ],
+  "license": "MIT AND CC0-1.0",
+  "source": "https://github.com/obizsko-cell/dialup-hearts/tree/main/themes/glitter-pager",
+  "preview": [
+    "preview.png"
+  ],
+  "shape": {
+    "button": {
+      "radius": 999
+    },
+    "field": {
+      "radius": 14
+    },
+    "composer": {
+      "radius": 22
+    },
+    "card": {
+      "radius": 20,
+      "shadow": {
+        "blur": 28,
+        "y": 8,
+        "colour": "#ff6ad544"
+      }
+    },
+    "menu": {
+      "radius": 16
+    },
+    "dialog": {
+      "radius": 22
+    },
+    "chip": {
+      "radius": 999
+    },
+    "toggle": {
+      "radius": 999
+    },
+    "avatar": {
+      "radius": 50
+    },
+    "row": {
+      "radius": 12,
+      "inset": [
+        8,
+        1
+      ]
+    },
+    "toast": {
+      "radius": 18
+    },
+    "popout": {
+      "radius": 18
+    },
+    "picker": {
+      "radius": 18
+    },
+    "actions": {
+      "radius": 14
+    },
+    "scrollbar": {
+      "radius": 999,
+      "width": 4,
+      "hover_width": 8
+    },
+    "outline_width": 1
+  },
+  "type": {
+    "headings": {
+      "weight": 800
+    },
+    "names": {
+      "weight": 700
+    }
+  },
+  "spacing": {
+    "message_group_gap": 16
+  },
+  "motion": {
+    "quick": 150,
+    "popup": 200,
+    "curve": "ease-out",
+    "hover": "lift",
+    "press": "scale",
+    "open": "zoom",
+    "close": "reverse"
+  },
+  "art": {
+    "surfaces": {
+      "chat": [
+        {
+          "image": "art/sparkles.png",
+          "fit": "cover",
+          "opacity": 0.55,
+          "frames": {
+            "count": 8,
+            "columns": 4,
+            "period": 2400
+          }
+        }
+      ],
+      "rail": {
+        "texture": "halftone",
+        "colour": "#ff6ad5",
+        "opacity": 0.12
+      },
+      "sidebar": {
+        "texture": "grain",
+        "colour": "#ffffff",
+        "opacity": 0.04
+      }
+    },
+    "glass": {
+      "surfaces": [
+        "menu",
+        "popout",
+        "picker"
+      ],
+      "blur": 18,
+      "opacity": 0.82,
+      "highlight": "#ffffff30",
+      "rim": {
+        "colour": "#ff6ad566",
+        "width": 1
+      }
+    },
+    "text": {
+      "names": {
+        "glow": {
+          "colour": "#ff6ad555",
+          "size": 2
+        }
+      },
+      "headings": {
+        "glow": {
+          "colour": "#9ee9ff44",
+          "size": 2
+        }
+      }
+    },
+    "particles": [
+      {
+        "preset": "sparkles",
+        "on": "message.sent",
+        "colours": [
+          "#ff6ad5",
+          "#9ee9ff",
+          "#ffffff"
+        ],
+        "count": 16,
+        "from": "send-button",
+        "z": "over"
+      },
+      {
+        "preset": "sparkles",
+        "on": "reaction.added",
+        "colours": [
+          "#ffd36a",
+          "#ff6ad5"
+        ],
+        "count": 8,
+        "from": "pointer",
+        "z": "over"
+      },
+      {
+        "preset": "sparkles",
+        "on": "theme.applied",
+        "colours": [
+          "#ff6ad5",
+          "#9ee9ff",
+          "#d4b8ff"
+        ],
+        "count": 30,
+        "from": "apply-button",
+        "z": "over"
+      }
+    ],
+    "events": {
+      "click": "ripple",
+      "hover": "gloss",
+      "select": {
+        "effect": "highlighter",
+        "colour": "#ff6ad5"
+      },
+      "reaction": "stamp"
+    },
+    "foil": {
+      "surfaces": [
+        "card"
+      ],
+      "opacity": 0.14
+    },
+    "transition": {
+      "kind": "fade",
+      "duration": 220
+    }
+  },
+  "sounds": {
+    "message": "sounds/message.ogg",
+    "mention": "sounds/mention.ogg",
+    "join": "sounds/join.ogg",
+    "leave": "sounds/leave.ogg",
+    "mute": "sounds/mute.ogg",
+    "unmute": "sounds/unmute.ogg",
+    "deafen": "sounds/deafen.ogg",
+    "undeafen": "sounds/undeafen.ogg",
+    "viewer-join": "sounds/viewer-join.ogg",
+    "viewer-leave": "sounds/viewer-leave.ogg",
+    "ring": "sounds/ring.ogg",
+    "ringback": "sounds/ringback.ogg",
+    "hover": {
+      "file": "sounds/hover.ogg",
+      "volume": 0.6
+    },
+    "press": "sounds/press.ogg",
+    "menu-open": "sounds/menu-open.ogg",
+    "menu-close": "sounds/menu-close.ogg",
+    "popup-open": "sounds/popup-open.ogg",
+    "popup-close": "sounds/popup-close.ogg",
+    "toggle-on": "sounds/toggle-on.ogg",
+    "toggle-off": "sounds/toggle-off.ogg",
+    "send": "sounds/send.ogg",
+    "reaction-add": "sounds/reaction-add.ogg",
+    "theme-applied": "sounds/theme-applied.ogg"
+  },
+  "layout": {
+    "messages": "bubbles",
+    "bubbles": {
+      "max_width": 70,
+      "radius": 20,
+      "own": {
+        "ground": "linear(135deg, #c2189a, #6a2bd9)"
+      },
+      "own_text": "#ffffff"
+    },
+    "rail_tiles": {
+      "shape": "square",
+      "radius": 16,
+      "hover": "lift",
+      "hover_amount": 3,
+      "pill": true
+    }
+  },
+  "content": {
+    "avatars": {
+      "ring": {
+        "colour": "#ff6ad5",
+        "width": 2
+      }
+    }
+  },
+  "chrome": {
+    "labels": {
+      "composer": "txt #{channel} ♡",
+      "typing": "{name} is typing ✧"
+    }
+  },
+  "variants": {
+    "dark": {
+      "base": "yap",
+      "content": {
+        "names": {
+          "palette": [
+            "#ff6ad5",
+            "#9ee9ff",
+            "#ffd36a",
+            "#c3a6ff"
+          ]
+        }
+      },
+      "colours": {
+        "hover": "#ffffff14",
+        "row-hover": "#ffffff0d",
+        "active": "#ffffff1f",
+        "shimmer": "#ffffff10",
+        "overlay": "#ffffff",
+        "rail": "linear(180deg, #2a0f3d, #12061c)",
+        "sidebar": "#1b0f2b",
+        "chat": "#1f1131",
+        "panel": "#170c25",
+        "raised": "#2c1945",
+        "field": "#2e1b47",
+        "line": "#3b2557",
+        "text": "#fdf2ff",
+        "secondary": "#e2cdf0",
+        "faint": "#8a74a0",
+        "muted": "#bba3cf",
+        "link": "#8eeaff",
+        "accent": "linear(90deg, #ff6ad5, #b36bff)",
+        "accent-hover": "#ff8fe0",
+        "on-accent": "#1c0628",
+        "sunken": "#12061c",
+        "live": "#7dffc4",
+        "loud": "#ffd36a",
+        "outline": "#3b2557",
+        "outline-chat": "#3b2557",
+        "outline-field": "#3b2557",
+        "edge": "#12061c",
+        "stage": "#1f1131",
+        "composer": "#2e1b47",
+        "menu": "#2c1945",
+        "actions": "#2c1945",
+        "account": "#170c25",
+        "code": "#12061c",
+        "embed": "#170c25",
+        "tooltip": "#12061c",
+        "button-default": "#2e1b47",
+        "button-default-hover": "#2c1945",
+        "reply-spine": "#8a74a0",
+        "avatar": "#8a74a0",
+        "accent-text": "#8eeaff",
+        "selection": "#ff6ad555",
+        "accent-soft": "#ff6ad526",
+        "mentioned": "#ffd36a14",
+        "mentioned-hover": "#ffd36a1f",
+        "mention-chip": "#8eeaff",
+        "focus-ring": "#ff6ad5",
+        "row-selected": "#2c1945",
+        "row-selected-text": "#fdf2ff"
+      }
+    }
+  }
+}
